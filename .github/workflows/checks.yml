@@ -1,0 +1,15 @@
+name: Local benchmark checks
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s evals -v
+      - run: python3 -m json.tool evals/cases.json > /dev/null
+      - run: |
+          test -s sidegig-scout/SKILL.md
+          test -s sidegig-scout/references/research-checklist.md
+          test -s sidegig-scout/references/decision-checks.md

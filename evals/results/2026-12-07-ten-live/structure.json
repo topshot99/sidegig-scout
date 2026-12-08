@@ -1,0 +1,119 @@
+{
+  "path": "working/v02/sidegig-scout/SKILL.md",
+  "skill_name": "sidegig-scout",
+  "directory_name": "sidegig-scout",
+  "file_size_bytes": 7379,
+  "skill_count": 0,
+  "checks": [
+    {
+      "id": "file_exists",
+      "label": "File exists",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "file_size",
+      "label": "File size",
+      "status": "PASS",
+      "detail": "7,379 bytes"
+    },
+    {
+      "id": "utf8",
+      "label": "UTF-8 readable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "frontmatter_delimiters",
+      "label": "Frontmatter delimiters",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "yaml_parseable",
+      "label": "YAML parseable",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "name_present",
+      "label": "name field present",
+      "status": "PASS",
+      "detail": "name: 'sidegig-scout'"
+    },
+    {
+      "id": "name_format",
+      "label": "name format valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "name_dir_match",
+      "label": "name matches directory",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "description_length",
+      "label": "description length",
+      "status": "PASS",
+      "detail": "456/1024 units"
+    },
+    {
+      "id": "description_present",
+      "label": "description present",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "spec_frontmatter_keys",
+      "label": "AgentSkills frontmatter keys",
+      "status": "PASS",
+      "detail": "All top-level keys are spec-legal (compatibility, description, license, metadata, name)."
+    },
+    {
+      "id": "host_extension_keys",
+      "label": "host-specific frontmatter keys",
+      "status": "PASS",
+      "detail": "None present."
+    },
+    {
+      "id": "metadata_values",
+      "label": "metadata values are strings",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "compatibility_length",
+      "label": "compatibility length",
+      "status": "PASS",
+      "detail": "135/500 units"
+    },
+    {
+      "id": "allowed_tools_type",
+      "label": "allowed-tools type",
+      "status": "SKIP",
+      "detail": "No 'allowed-tools:' field."
+    },
+    {
+      "id": "cowork_category",
+      "label": "category valid",
+      "status": "PASS",
+      "detail": "category: 'research'"
+    },
+    {
+      "id": "body_content",
+      "label": "Body has content",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "skill_count",
+      "label": "Skill count within limit",
+      "status": "PASS",
+      "detail": "1/50 after publish (0 published; this candidate is not yet in the skills dir)"
+    }
+  ],
+  "ruleset_version": "4",
+  "passed": true
+}

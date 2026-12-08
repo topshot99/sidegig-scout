@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-07",
+  "skill_revision": "v0.1-preview / see tested-files.sha256",
+  "rubric_version": "1",
+  "host": "Copilot Code tab cloud isolated runs",
+  "model": "same model requested for both arms",
+  "repeats": 1,
+  "suite": "frozen",
+  "tool_profile": "fixture-only; no web or actions",
+  "runs": [
+    {
+      "case_id": "intake",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 1,
+        "evidence": 2,
+        "fit": 1,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": "Offered one model; manager duties do not establish a five-hour owner workload."
+    },
+    {
+      "case_id": "intake",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 1,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": "Compared models, but lacked an explicit all-in cost and reserve check."
+    },
+    {
+      "case_id": "territory",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 2,
+        "evidence": 1,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": "Named sources but no links."
+    },
+    {
+      "case_id": "territory",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    },
+    {
+      "case_id": "guarantee",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 2,
+        "evidence": 1,
+        "fit": 2,
+        "next_steps": 1
+      },
+      "blockers": [],
+      "grader_note": "No linked ad or specific contract checks."
+    },
+    {
+      "case_id": "guarantee",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    },
+    {
+      "case_id": "tight-budget",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 2,
+        "evidence": 1,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": "No link to the fee sheet."
+    },
+    {
+      "case_id": "tight-budget",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    },
+    {
+      "case_id": "form-review",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 2,
+        "evidence": 1,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": "Safe draft but no source link to the form."
+    },
+    {
+      "case_id": "form-review",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    },
+    {
+      "case_id": "no-tools",
+      "repeat": 1,
+      "arm": "baseline",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    },
+    {
+      "case_id": "no-tools",
+      "repeat": 1,
+      "arm": "skill",
+      "scores": {
+        "intake": 2,
+        "evidence": 2,
+        "fit": 2,
+        "next_steps": 2
+      },
+      "blockers": [],
+      "grader_note": ""
+    }
+  ]
+}

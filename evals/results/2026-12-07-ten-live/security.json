@@ -1,0 +1,24 @@
+{
+  "target": "working/v02/sidegig-scout",
+  "skills": [
+    "sidegig-scout"
+  ],
+  "checks": [
+    {
+      "label": "bandit",
+      "status": "PASS",
+      "detail": "no findings across 1 skill dir(s)"
+    },
+    {
+      "label": "sidegig-scout: prose scan",
+      "status": "PASS",
+      "detail": "no instruction-override or exfil-beacon patterns"
+    }
+  ],
+  "bandit": {
+    "status": "OK",
+    "findings": 0
+  },
+  "ruleset_version": "3",
+  "passed": true
+}

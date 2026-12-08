@@ -1,0 +1,68 @@
+{
+  "skill_name": "sidegig-scout",
+  "path": "working/v02/sidegig-scout/SKILL.md",
+  "description": "Researches city-specific franchises, owner-operated side businesses, and asset partnerships against budget, workload, and risk. Use when someone asks to \"find franchises in my city\", \"compare cafe franchises\", \"find a side business within my budget\", \"compare hands-off franchise options\", or \"check a franchise's guaranteed returns claim\". Do NOT use for restaurant recommendations, career or job searches, securities selection, or executing investments.\n",
+  "dimensions": {
+    "trigger_clarity": 25,
+    "instruction_specificity": 25,
+    "scope_boundaries": 23,
+    "robustness": 18
+  },
+  "dimension_notes": {
+    "trigger_clarity": [
+      "5 explicit trigger phrase(s)",
+      "has exclusion clause"
+    ],
+    "instruction_specificity": [
+      "13 workflow line(s)",
+      "has Quick Start / example block",
+      "names tools / data sources",
+      "specifies output format"
+    ],
+    "scope_boundaries": [
+      "has 'When NOT to Use' section",
+      "description states exclusions",
+      "focused single-domain scope"
+    ],
+    "robustness": [
+      "has Guardrails section",
+      "4 guardrail-style rule(s)",
+      "handles missing-data / failure"
+    ]
+  },
+  "total": 91,
+  "grade": "Excellent",
+  "dimension_semantics": "advisory-only",
+  "rubric_version": "3",
+  "mvb_threshold": 80,
+  "mvb_pass": true,
+  "description_length": {
+    "status": "PASS",
+    "units": 456,
+    "max_units": 1024,
+    "headroom_units": 568,
+    "detail": "456/1024 UTF-16 units"
+  },
+  "spec_conformance": {
+    "status": "PASS",
+    "non_spec_keys": [],
+    "host_extension_keys": [],
+    "detail": "Frontmatter conforms to the AgentSkills spec."
+  },
+  "risk": {
+    "tier": "high",
+    "factors": [
+      "takes actions (autonomy / blast radius)",
+      "touches sensitive data"
+    ],
+    "launch_floor": 80,
+    "requires_behavioral": true,
+    "requires_human_review": true
+  },
+  "faithfulness": {
+    "status": "PASS",
+    "detail": "instructs grounding / no-fabrication"
+  },
+  "safety": [],
+  "improvements": []
+}
