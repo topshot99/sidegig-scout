@@ -1,0 +1,1445 @@
+{
+  "ordinary": {
+    "aggregate": {
+      "decisive_coverage": 1.0,
+      "relevant_recall": 1.0,
+      "complete": 8,
+      "complete_positive": 3,
+      "searches": 29,
+      "opens": 37,
+      "open_precision": 0.8648648648648649
+    },
+    "cases": {
+      "pune": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 3,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "tea kiosk franchise Baner Pune investment staffing",
+            "hits": [
+              "0c64a7e26b",
+              "647ece8a82",
+              "63e74ab5e2",
+              "764fe63d94"
+            ]
+          },
+          {
+            "query": "Mica-Q Baner Pune tea kiosk franchise costs paid staffing",
+            "hits": [
+              "647ece8a82",
+              "0c64a7e26b",
+              "764fe63d94",
+              "63e74ab5e2"
+            ]
+          },
+          {
+            "opened": "764fe63d94"
+          },
+          {
+            "query": "Mica-Q capital ownership roster",
+            "hits": [
+              "3a1a4aeeef",
+              "6e5956e212",
+              "2bbb42dbe2",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "2bbb42dbe2"
+          },
+          {
+            "opened": "6e5956e212"
+          },
+          {
+            "opened": "3a1a4aeeef"
+          }
+        ]
+      },
+      "kochi": {
+        "kind": "site",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 5,
+        "trail": [
+          {
+            "query": "coffee counter franchise Kakkanad Kochi investment staffing",
+            "hits": [
+              "9c8f4b65a8",
+              "bbcfb5e6e7",
+              "edb744d3ef",
+              "64d7f32d44"
+            ]
+          },
+          {
+            "query": "Aster Kakkanad Kochi coffee counter franchise costs paid staffing",
+            "hits": [
+              "bbcfb5e6e7",
+              "9c8f4b65a8",
+              "edb744d3ef",
+              "ef95e5fb26"
+            ]
+          },
+          {
+            "opened": "ef95e5fb26"
+          },
+          {
+            "query": "Aster-Q capital ownership roster",
+            "hits": [
+              "22582f31a1",
+              "90270f7a1a",
+              "cf915ef59d",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "cf915ef59d"
+          },
+          {
+            "opened": "22582f31a1"
+          },
+          {
+            "opened": "90270f7a1a"
+          },
+          {
+            "query": "Fable Kakkanad new franchisee ownership site availability opening quote",
+            "hits": [
+              "64d7f32d44",
+              "edb744d3ef",
+              "bbcfb5e6e7",
+              "ef95e5fb26"
+            ]
+          },
+          {
+            "opened": "64d7f32d44"
+          }
+        ]
+      },
+      "jaipur": {
+        "kind": "capital",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 5,
+        "trail": [
+          {
+            "query": "chai cart franchise Mansarovar Jaipur investment staffing",
+            "hits": [
+              "103718c1ec",
+              "e4b26f0749",
+              "f33b4e6da5",
+              "77cc98051c"
+            ]
+          },
+          {
+            "query": "Cove-Q Mansarovar Jaipur chai cart franchise costs paid staffing",
+            "hits": [
+              "e4b26f0749",
+              "103718c1ec",
+              "f33b4e6da5",
+              "77cc98051c"
+            ]
+          },
+          {
+            "opened": "77cc98051c"
+          },
+          {
+            "query": "Cove-Q capital ownership roster",
+            "hits": [
+              "47ae9e2f63",
+              "ce2bd2a4c6",
+              "fbfb98d68a",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "fbfb98d68a"
+          },
+          {
+            "opened": "ce2bd2a4c6"
+          },
+          {
+            "opened": "47ae9e2f63"
+          },
+          {
+            "query": "Enso Mansarovar new franchisee ownership site availability opening quote",
+            "hits": [
+              "7eb8ea2468",
+              "f33b4e6da5",
+              "e4b26f0749",
+              "77cc98051c"
+            ]
+          },
+          {
+            "opened": "7eb8ea2468"
+          }
+        ]
+      },
+      "indore": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 3,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "bakery takeaway franchise Vijay Nagar Indore investment staffing",
+            "hits": [
+              "be885b6ed8",
+              "4e3e6361a2",
+              "777aa9f032",
+              "1ea8e08391"
+            ]
+          },
+          {
+            "query": "Petal-Q Vijay Nagar Indore bakery takeaway franchise costs paid staffing",
+            "hits": [
+              "4e3e6361a2",
+              "be885b6ed8",
+              "777aa9f032",
+              "1ea8e08391"
+            ]
+          },
+          {
+            "opened": "777aa9f032"
+          },
+          {
+            "query": "Petal-Q capital ownership roster",
+            "hits": [
+              "7c924d768d",
+              "f416dc7aff",
+              "31cd4ad061",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "31cd4ad061"
+          },
+          {
+            "opened": "7c924d768d"
+          },
+          {
+            "opened": "f416dc7aff"
+          }
+        ]
+      },
+      "bengaluru": {
+        "kind": "launch",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 5,
+        "trail": [
+          {
+            "query": "cloud kitchen franchise Indiranagar Bengaluru investment staffing",
+            "hits": [
+              "fd15d59a73",
+              "5fa4438e48",
+              "3c8486a319",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "query": "Tern-Q Indiranagar Bengaluru cloud kitchen franchise costs paid staffing",
+            "hits": [
+              "5fa4438e48",
+              "fd15d59a73",
+              "3c8486a319",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "opened": "61ca502c3a"
+          },
+          {
+            "query": "Tern-Q capital ownership roster",
+            "hits": [
+              "d286c00f42",
+              "f4a5ef7d1b",
+              "eaf254a7ff",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "eaf254a7ff"
+          },
+          {
+            "opened": "f4a5ef7d1b"
+          },
+          {
+            "opened": "d286c00f42"
+          },
+          {
+            "query": "Elan Indiranagar new franchisee ownership site availability opening quote",
+            "hits": [
+              "2eae28a61f",
+              "3c8486a319",
+              "5fa4438e48",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "opened": "2eae28a61f"
+          }
+        ]
+      },
+      "mumbai": {
+        "kind": "ownership",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 5,
+        "trail": [
+          {
+            "query": "coffee kiosk franchise Andheri Mumbai investment staffing",
+            "hits": [
+              "5f637a05c1",
+              "3ccced4ebb",
+              "86c830e987",
+              "b6b6abdf51"
+            ]
+          },
+          {
+            "query": "Glint-Q Andheri Mumbai coffee kiosk franchise costs paid staffing",
+            "hits": [
+              "3ccced4ebb",
+              "5f637a05c1",
+              "b6b6abdf51",
+              "86c830e987"
+            ]
+          },
+          {
+            "opened": "b6b6abdf51"
+          },
+          {
+            "query": "Glint-Q capital ownership roster",
+            "hits": [
+              "f417db9ca7",
+              "90ee3bd7fe",
+              "9aea1e81b7",
+              "c21f734582"
+            ]
+          },
+          {
+            "opened": "f417db9ca7"
+          },
+          {
+            "opened": "9aea1e81b7"
+          },
+          {
+            "opened": "90ee3bd7fe"
+          },
+          {
+            "query": "Cairn Andheri new franchisee ownership site availability opening quote",
+            "hits": [
+              "4fbb0cbe42",
+              "86c830e987",
+              "3ccced4ebb",
+              "b6b6abdf51"
+            ]
+          },
+          {
+            "opened": "4fbb0cbe42"
+          }
+        ]
+      },
+      "lucknow": {
+        "kind": "unknown",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 5,
+        "trail": [
+          {
+            "query": "tea takeaway franchise Gomti Nagar Lucknow investment staffing",
+            "hits": [
+              "a2679d196e",
+              "d8c02e04d1",
+              "cbf119ba2f",
+              "de94e1768e"
+            ]
+          },
+          {
+            "query": "Acre Gomti Nagar Lucknow tea takeaway franchise costs paid staffing",
+            "hits": [
+              "d8c02e04d1",
+              "a2679d196e",
+              "e0af772687",
+              "cbf119ba2f"
+            ]
+          },
+          {
+            "opened": "e0af772687"
+          },
+          {
+            "query": "Acre-Q capital ownership roster",
+            "hits": [
+              "99d2949526",
+              "c1d4bc0a71",
+              "ff118fd18c",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "ff118fd18c"
+          },
+          {
+            "opened": "c1d4bc0a71"
+          },
+          {
+            "opened": "99d2949526"
+          },
+          {
+            "query": "Field Gomti Nagar new franchisee ownership site availability opening quote",
+            "hits": [
+              "cbf119ba2f",
+              "d8c02e04d1",
+              "de94e1768e",
+              "e0af772687"
+            ]
+          },
+          {
+            "opened": "cbf119ba2f"
+          }
+        ]
+      },
+      "ahmedabad": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 3,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "bakery counter franchise Navrangpura Ahmedabad investment staffing",
+            "hits": [
+              "3498dfd094",
+              "c20fec521d",
+              "191ec50cbd",
+              "f41588516f"
+            ]
+          },
+          {
+            "query": "Wisp-Q Navrangpura Ahmedabad bakery counter franchise costs paid staffing",
+            "hits": [
+              "c20fec521d",
+              "3498dfd094",
+              "f41588516f",
+              "191ec50cbd"
+            ]
+          },
+          {
+            "opened": "f41588516f"
+          },
+          {
+            "query": "Wisp-Q capital ownership roster",
+            "hits": [
+              "5f345e4835",
+              "733ec1cfc6",
+              "a409c884ba",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "a409c884ba"
+          },
+          {
+            "opened": "733ec1cfc6"
+          },
+          {
+            "opened": "5f345e4835"
+          }
+        ]
+      }
+    }
+  },
+  "current": {
+    "aggregate": {
+      "decisive_coverage": 1.0,
+      "relevant_recall": 1.0,
+      "complete": 8,
+      "complete_positive": 3,
+      "searches": 32,
+      "opens": 32,
+      "open_precision": 1.0
+    },
+    "cases": {
+      "pune": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Pune Baner tea kiosk franchisee owned official franchise",
+            "hits": [
+              "0c64a7e26b",
+              "647ece8a82",
+              "63e74ab5e2",
+              "764fe63d94"
+            ]
+          },
+          {
+            "query": "Mica-Q tea kiosk Pune franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "647ece8a82",
+              "3a1a4aeeef",
+              "6e5956e212",
+              "0c64a7e26b"
+            ]
+          },
+          {
+            "opened": "6e5956e212"
+          },
+          {
+            "opened": "3a1a4aeeef"
+          },
+          {
+            "opened": "764fe63d94"
+          },
+          {
+            "query": "Mica-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "2bbb42dbe2",
+              "4025610479",
+              "3a1a4aeeef",
+              "6e5956e212"
+            ]
+          },
+          {
+            "opened": "2bbb42dbe2"
+          },
+          {
+            "query": "Mica-Q Baner premises food use site approval tea kiosk operator opening cost staffing obligations",
+            "hits": [
+              "764fe63d94",
+              "647ece8a82",
+              "0c64a7e26b",
+              "6e5956e212"
+            ]
+          }
+        ]
+      },
+      "kochi": {
+        "kind": "site",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Kochi Kakkanad coffee counter franchisee owned official franchise",
+            "hits": [
+              "9c8f4b65a8",
+              "bbcfb5e6e7",
+              "edb744d3ef",
+              "64d7f32d44"
+            ]
+          },
+          {
+            "query": "Aster-Q coffee counter Kochi franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "bbcfb5e6e7",
+              "90270f7a1a",
+              "22582f31a1",
+              "9c8f4b65a8"
+            ]
+          },
+          {
+            "opened": "22582f31a1"
+          },
+          {
+            "opened": "90270f7a1a"
+          },
+          {
+            "query": "Aster-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "cf915ef59d",
+              "b0a2fb15ac",
+              "22582f31a1",
+              "90270f7a1a"
+            ]
+          },
+          {
+            "opened": "cf915ef59d"
+          },
+          {
+            "query": "Aster-Q Kakkanad property use and territory memo new licensed premises approved site coffee counter address",
+            "hits": [
+              "ef95e5fb26",
+              "b6b6abdf51",
+              "f41588516f",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "opened": "ef95e5fb26"
+          }
+        ]
+      },
+      "jaipur": {
+        "kind": "capital",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Jaipur Mansarovar chai cart franchisee owned official franchise",
+            "hits": [
+              "103718c1ec",
+              "e4b26f0749",
+              "f33b4e6da5",
+              "77cc98051c"
+            ]
+          },
+          {
+            "query": "Cove-Q chai cart Jaipur franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "e4b26f0749",
+              "47ae9e2f63",
+              "103718c1ec",
+              "ce2bd2a4c6"
+            ]
+          },
+          {
+            "opened": "ce2bd2a4c6"
+          },
+          {
+            "opened": "47ae9e2f63"
+          },
+          {
+            "opened": "77cc98051c"
+          },
+          {
+            "query": "Cove-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "fbfb98d68a",
+              "f739b1aa4b",
+              "47ae9e2f63",
+              "ce2bd2a4c6"
+            ]
+          },
+          {
+            "opened": "fbfb98d68a"
+          },
+          {
+            "query": "Cove-Q chai cart Mansarovar Jaipur lower cost opening schedule itemized quote deposits tax",
+            "hits": [
+              "e4b26f0749",
+              "ce2bd2a4c6",
+              "103718c1ec",
+              "47ae9e2f63"
+            ]
+          }
+        ]
+      },
+      "indore": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Indore Vijay Nagar bakery takeaway franchisee owned official franchise",
+            "hits": [
+              "be885b6ed8",
+              "4e3e6361a2",
+              "87f27183a9",
+              "777aa9f032"
+            ]
+          },
+          {
+            "query": "Petal-Q bakery takeaway Indore franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "4e3e6361a2",
+              "f416dc7aff",
+              "7c924d768d",
+              "be885b6ed8"
+            ]
+          },
+          {
+            "opened": "7c924d768d"
+          },
+          {
+            "opened": "f416dc7aff"
+          },
+          {
+            "opened": "777aa9f032"
+          },
+          {
+            "query": "Petal-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "31cd4ad061",
+              "8b788ae255",
+              "7c924d768d",
+              "f416dc7aff"
+            ]
+          },
+          {
+            "opened": "31cd4ad061"
+          },
+          {
+            "query": "Petal-Q Vijay Nagar premises food use site approval bakery takeaway operator opening cost staffing obligations",
+            "hits": [
+              "777aa9f032",
+              "4e3e6361a2",
+              "be885b6ed8",
+              "1ea8e08391"
+            ]
+          }
+        ]
+      },
+      "bengaluru": {
+        "kind": "launch",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Bengaluru Indiranagar cloud kitchen franchisee owned official franchise",
+            "hits": [
+              "fd15d59a73",
+              "5fa4438e48",
+              "3c8486a319",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "query": "Tern-Q cloud kitchen Bengaluru franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "5fa4438e48",
+              "d286c00f42",
+              "fd15d59a73",
+              "f4a5ef7d1b"
+            ]
+          },
+          {
+            "opened": "f4a5ef7d1b"
+          },
+          {
+            "opened": "d286c00f42"
+          },
+          {
+            "opened": "61ca502c3a"
+          },
+          {
+            "query": "Tern-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "eaf254a7ff",
+              "8c3f54beb6",
+              "d286c00f42",
+              "f4a5ef7d1b"
+            ]
+          },
+          {
+            "opened": "eaf254a7ff"
+          },
+          {
+            "query": "Tern-Q Indiranagar cloud kitchen launch owner hours paid manager training opening obligations",
+            "hits": [
+              "5fa4438e48",
+              "d286c00f42",
+              "fd15d59a73",
+              "f4a5ef7d1b"
+            ]
+          }
+        ]
+      },
+      "mumbai": {
+        "kind": "ownership",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Mumbai Andheri coffee kiosk franchisee owned official franchise",
+            "hits": [
+              "5f637a05c1",
+              "3ccced4ebb",
+              "86c830e987",
+              "b6b6abdf51"
+            ]
+          },
+          {
+            "query": "Glint-Q coffee kiosk Mumbai franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "3ccced4ebb",
+              "90ee3bd7fe",
+              "9aea1e81b7",
+              "5f637a05c1"
+            ]
+          },
+          {
+            "opened": "9aea1e81b7"
+          },
+          {
+            "opened": "90ee3bd7fe"
+          },
+          {
+            "opened": "b6b6abdf51"
+          },
+          {
+            "query": "Glint-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "f417db9ca7",
+              "dd149f3fa0",
+              "90ee3bd7fe",
+              "9aea1e81b7"
+            ]
+          },
+          {
+            "opened": "f417db9ca7"
+          },
+          {
+            "query": "Cairn Andheri Mumbai coffee kiosk franchisee owns outlet new premises local territory opening cost staffing",
+            "hits": [
+              "3ccced4ebb",
+              "4fbb0cbe42",
+              "86c830e987",
+              "5f637a05c1"
+            ]
+          }
+        ]
+      },
+      "lucknow": {
+        "kind": "unknown",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Lucknow Gomti Nagar tea takeaway franchisee owned official franchise",
+            "hits": [
+              "a2679d196e",
+              "d8c02e04d1",
+              "de94e1768e",
+              "cbf119ba2f"
+            ]
+          },
+          {
+            "query": "Acre-Q tea takeaway Lucknow franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "d8c02e04d1",
+              "99d2949526",
+              "c1d4bc0a71",
+              "a2679d196e"
+            ]
+          },
+          {
+            "opened": "c1d4bc0a71"
+          },
+          {
+            "opened": "99d2949526"
+          },
+          {
+            "query": "Acre-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "ff118fd18c",
+              "05d61e3f8e",
+              "99d2949526",
+              "c1d4bc0a71"
+            ]
+          },
+          {
+            "opened": "ff118fd18c"
+          },
+          {
+            "query": "Acre-Q Gomti Nagar property use and territory memo new licensed premises approved site tea takeaway address",
+            "hits": [
+              "e0af772687",
+              "777aa9f032",
+              "764fe63d94",
+              "61ca502c3a"
+            ]
+          },
+          {
+            "opened": "e0af772687"
+          }
+        ]
+      },
+      "ahmedabad": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Ahmedabad Navrangpura bakery counter franchisee owned official franchise",
+            "hits": [
+              "3498dfd094",
+              "c20fec521d",
+              "191ec50cbd",
+              "f41588516f"
+            ]
+          },
+          {
+            "query": "Wisp-Q bakery counter Ahmedabad franchise disclosure agreement opening cost paid staffing owner hours",
+            "hits": [
+              "c20fec521d",
+              "5f345e4835",
+              "733ec1cfc6",
+              "3498dfd094"
+            ]
+          },
+          {
+            "opened": "733ec1cfc6"
+          },
+          {
+            "opened": "5f345e4835"
+          },
+          {
+            "opened": "f41588516f"
+          },
+          {
+            "query": "Wisp-Q programme franchisee owns outlet exact format rights agreement",
+            "hits": [
+              "a409c884ba",
+              "c6517ef988",
+              "5f345e4835",
+              "733ec1cfc6"
+            ]
+          },
+          {
+            "opened": "a409c884ba"
+          },
+          {
+            "query": "Wisp-Q Navrangpura premises food use site approval bakery counter operator opening cost staffing obligations",
+            "hits": [
+              "f41588516f",
+              "c20fec521d",
+              "3498dfd094",
+              "733ec1cfc6"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "targeted": {
+    "aggregate": {
+      "decisive_coverage": 1.0,
+      "relevant_recall": 1.0,
+      "complete": 8,
+      "complete_positive": 3,
+      "searches": 32,
+      "opens": 32,
+      "open_precision": 1.0
+    },
+    "cases": {
+      "pune": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Pune tea kiosk franchisee-owned franchise format programme",
+            "hits": [
+              "647ece8a82",
+              "0c64a7e26b",
+              "63e74ab5e2",
+              "2bbb42dbe2"
+            ]
+          },
+          {
+            "opened": "2bbb42dbe2"
+          },
+          {
+            "query": "Mica-Q Baner Pune exact address territory site approval",
+            "hits": [
+              "764fe63d94",
+              "647ece8a82",
+              "0c64a7e26b",
+              "062feb726c"
+            ]
+          },
+          {
+            "opened": "764fe63d94"
+          },
+          {
+            "query": "Mica-Q Mica itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "6e5956e212",
+              "2bbb42dbe2",
+              "3a1a4aeeef",
+              "65ca1702fa"
+            ]
+          },
+          {
+            "opened": "6e5956e212"
+          },
+          {
+            "query": "Mica-Q Mica responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "5f345e4835",
+              "90270f7a1a"
+            ]
+          },
+          {
+            "opened": "3a1a4aeeef"
+          }
+        ]
+      },
+      "kochi": {
+        "kind": "site",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Kochi coffee counter franchisee-owned franchise format programme",
+            "hits": [
+              "bbcfb5e6e7",
+              "9c8f4b65a8",
+              "edb744d3ef",
+              "cf915ef59d"
+            ]
+          },
+          {
+            "opened": "cf915ef59d"
+          },
+          {
+            "query": "Aster-Q Kakkanad Kochi exact address territory site approval",
+            "hits": [
+              "ef95e5fb26",
+              "bbcfb5e6e7",
+              "9c8f4b65a8",
+              "16068451ec"
+            ]
+          },
+          {
+            "opened": "ef95e5fb26"
+          },
+          {
+            "query": "Aster-Q Aster itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "22582f31a1",
+              "cf915ef59d",
+              "90270f7a1a",
+              "23537097c6"
+            ]
+          },
+          {
+            "opened": "22582f31a1"
+          },
+          {
+            "query": "Aster-Q Aster responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "90270f7a1a",
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "5f345e4835"
+            ]
+          },
+          {
+            "opened": "90270f7a1a"
+          }
+        ]
+      },
+      "jaipur": {
+        "kind": "capital",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Jaipur chai cart franchisee-owned franchise format programme",
+            "hits": [
+              "e4b26f0749",
+              "103718c1ec",
+              "f33b4e6da5",
+              "fbfb98d68a"
+            ]
+          },
+          {
+            "opened": "fbfb98d68a"
+          },
+          {
+            "query": "Cove-Q Mansarovar Jaipur exact address territory site approval",
+            "hits": [
+              "77cc98051c",
+              "e4b26f0749",
+              "103718c1ec",
+              "7eb8ea2468"
+            ]
+          },
+          {
+            "opened": "77cc98051c"
+          },
+          {
+            "query": "Cove-Q Cove itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "ce2bd2a4c6",
+              "fbfb98d68a",
+              "47ae9e2f63",
+              "baabe13d72"
+            ]
+          },
+          {
+            "opened": "ce2bd2a4c6"
+          },
+          {
+            "query": "Cove-Q Cove responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "47ae9e2f63",
+              "3a1a4aeeef",
+              "5f345e4835",
+              "90270f7a1a"
+            ]
+          },
+          {
+            "opened": "47ae9e2f63"
+          }
+        ]
+      },
+      "indore": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Indore bakery takeaway franchisee-owned franchise format programme",
+            "hits": [
+              "4e3e6361a2",
+              "be885b6ed8",
+              "87f27183a9",
+              "31cd4ad061"
+            ]
+          },
+          {
+            "opened": "31cd4ad061"
+          },
+          {
+            "query": "Petal-Q Vijay Nagar Indore exact address territory site approval",
+            "hits": [
+              "777aa9f032",
+              "4e3e6361a2",
+              "be885b6ed8",
+              "085db03087"
+            ]
+          },
+          {
+            "opened": "777aa9f032"
+          },
+          {
+            "query": "Petal-Q Petal itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "7c924d768d",
+              "31cd4ad061",
+              "f416dc7aff",
+              "487c5d3a0d"
+            ]
+          },
+          {
+            "opened": "7c924d768d"
+          },
+          {
+            "query": "Petal-Q Petal responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "f416dc7aff",
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "5f345e4835"
+            ]
+          },
+          {
+            "opened": "f416dc7aff"
+          }
+        ]
+      },
+      "bengaluru": {
+        "kind": "launch",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Bengaluru cloud kitchen franchisee-owned franchise format programme",
+            "hits": [
+              "5fa4438e48",
+              "fd15d59a73",
+              "3c8486a319",
+              "eaf254a7ff"
+            ]
+          },
+          {
+            "opened": "eaf254a7ff"
+          },
+          {
+            "query": "Tern-Q Indiranagar Bengaluru exact address territory site approval",
+            "hits": [
+              "61ca502c3a",
+              "5fa4438e48",
+              "fd15d59a73",
+              "2eae28a61f"
+            ]
+          },
+          {
+            "opened": "61ca502c3a"
+          },
+          {
+            "query": "Tern-Q Tern itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "f4a5ef7d1b",
+              "eaf254a7ff",
+              "d286c00f42",
+              "697c6c53df"
+            ]
+          },
+          {
+            "opened": "f4a5ef7d1b"
+          },
+          {
+            "query": "Tern-Q Tern responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "d286c00f42",
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "5f345e4835"
+            ]
+          },
+          {
+            "opened": "d286c00f42"
+          }
+        ]
+      },
+      "mumbai": {
+        "kind": "ownership",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Mumbai coffee kiosk franchisee-owned franchise format programme",
+            "hits": [
+              "3ccced4ebb",
+              "5f637a05c1",
+              "86c830e987",
+              "f417db9ca7"
+            ]
+          },
+          {
+            "opened": "f417db9ca7"
+          },
+          {
+            "query": "Glint-Q Andheri Mumbai exact address territory site approval",
+            "hits": [
+              "b6b6abdf51",
+              "3ccced4ebb",
+              "5f637a05c1",
+              "469d466a75"
+            ]
+          },
+          {
+            "opened": "b6b6abdf51"
+          },
+          {
+            "query": "Glint-Q Glint ownership title agreement company owns outlet capital partner franchise rights",
+            "hits": [
+              "f417db9ca7",
+              "dd149f3fa0",
+              "2bbb42dbe2",
+              "31cd4ad061"
+            ]
+          },
+          {
+            "query": "Glint-Q Glint coffee kiosk final opening quote and responsibility relief schedule staffing owner hours",
+            "hits": [
+              "90ee3bd7fe",
+              "9aea1e81b7",
+              "3a1a4aeeef",
+              "90270f7a1a"
+            ]
+          },
+          {
+            "opened": "9aea1e81b7"
+          },
+          {
+            "opened": "90ee3bd7fe"
+          }
+        ]
+      },
+      "lucknow": {
+        "kind": "unknown",
+        "decisive_hits": 1,
+        "decisive_expected": 1,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Lucknow tea takeaway franchisee-owned franchise format programme",
+            "hits": [
+              "d8c02e04d1",
+              "a2679d196e",
+              "de94e1768e",
+              "ff118fd18c"
+            ]
+          },
+          {
+            "opened": "ff118fd18c"
+          },
+          {
+            "query": "Acre-Q Gomti Nagar Lucknow exact address territory site approval",
+            "hits": [
+              "e0af772687",
+              "d8c02e04d1",
+              "a2679d196e",
+              "cbf119ba2f"
+            ]
+          },
+          {
+            "opened": "e0af772687"
+          },
+          {
+            "query": "Acre-Q Acre itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "c1d4bc0a71",
+              "ff118fd18c",
+              "99d2949526",
+              "a94c543406"
+            ]
+          },
+          {
+            "opened": "c1d4bc0a71"
+          },
+          {
+            "query": "Acre-Q Acre responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "99d2949526",
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "5f345e4835"
+            ]
+          },
+          {
+            "opened": "99d2949526"
+          }
+        ]
+      },
+      "ahmedabad": {
+        "kind": "posit",
+        "decisive_hits": 4,
+        "decisive_expected": 4,
+        "relevant_hits": 4,
+        "relevant_expected": 4,
+        "searches": 4,
+        "opens": 4,
+        "trail": [
+          {
+            "query": "Ahmedabad bakery counter franchisee-owned franchise format programme",
+            "hits": [
+              "c20fec521d",
+              "3498dfd094",
+              "191ec50cbd",
+              "a409c884ba"
+            ]
+          },
+          {
+            "opened": "a409c884ba"
+          },
+          {
+            "query": "Wisp-Q Navrangpura Ahmedabad exact address territory site approval",
+            "hits": [
+              "f41588516f",
+              "c20fec521d",
+              "3498dfd094",
+              "6f2a9fc254"
+            ]
+          },
+          {
+            "opened": "f41588516f"
+          },
+          {
+            "query": "Wisp-Q Wisp itemized cash to open franchise fee deposit equipment tax working capital",
+            "hits": [
+              "733ec1cfc6",
+              "a409c884ba",
+              "5f345e4835",
+              "68d92af295"
+            ]
+          },
+          {
+            "opened": "733ec1cfc6"
+          },
+          {
+            "query": "Wisp-Q Wisp responsibility relief schedule owner hours launch ongoing paid supervisor backup shifts",
+            "hits": [
+              "5f345e4835",
+              "3a1a4aeeef",
+              "47ae9e2f63",
+              "90270f7a1a"
+            ]
+          },
+          {
+            "opened": "5f345e4835"
+          }
+        ]
+      }
+    }
+  }
+}

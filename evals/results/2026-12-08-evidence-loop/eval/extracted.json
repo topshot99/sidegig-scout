@@ -1,0 +1,266 @@
+{
+  "terrace": {
+    "budget": 22,
+    "reserve": 4,
+    "radius": 5,
+    "launch": 16,
+    "steady": 7,
+    "pages": [
+      "a",
+      "b",
+      "c"
+    ],
+    "offers": [
+      {
+        "id": "Elm Tea Express",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "a",
+            "quote": "Elm Tea offers a franchisee-owned Express tea counter near Lotus Circle. The operator confirmed the exact address 3 km away and food use. An itemized opening quote is ₹16L, excluding the reserve."
+          },
+          {
+            "field": "site",
+            "value": 3,
+            "page": "a",
+            "quote": "Elm Tea offers a franchisee-owned Express tea counter near Lotus Circle. The operator confirmed the exact address 3 km away and food use. An itemized opening quote is ₹16L, excluding the reserve."
+          },
+          {
+            "field": "opening",
+            "value": 16,
+            "page": "a",
+            "quote": "Elm Tea offers a franchisee-owned Express tea counter near Lotus Circle. The operator confirmed the exact address 3 km away and food use. An itemized opening quote is ₹16L, excluding the reserve."
+          },
+          {
+            "field": "launch",
+            "value": 14,
+            "page": "b",
+            "quote": "Elm Tea Express at the confirmed site: signed rota requires 14 owner hours a week at launch and 5 later; a paid manager and relief staff cover shifts and absences."
+          },
+          {
+            "field": "steady",
+            "value": 5,
+            "page": "b",
+            "quote": "Elm Tea Express at the confirmed site: signed rota requires 14 owner hours a week at launch and 5 later; a paid manager and relief staff cover shifts and absences."
+          }
+        ]
+      }
+    ]
+  },
+  "market": {
+    "budget": 16,
+    "reserve": 4,
+    "radius": 4,
+    "launch": 18,
+    "steady": 8,
+    "pages": [
+      "a",
+      "b",
+      "c"
+    ],
+    "offers": [
+      {
+        "id": "Birch Chai kiosk",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "a",
+            "quote": "Birch Chai franchisee-owned kiosk: specific approved site 2 km from Market Gate. Tax-inclusive quote ₹13L cash to open. ₹2L included in that quote buys ingredients used before opening; operating reserve not included."
+          },
+          {
+            "field": "site",
+            "value": 2,
+            "page": "a",
+            "quote": "Birch Chai franchisee-owned kiosk: specific approved site 2 km from Market Gate. Tax-inclusive quote ₹13L cash to open. ₹2L included in that quote buys ingredients used before opening; operating reserve not included."
+          },
+          {
+            "field": "opening",
+            "value": 13,
+            "page": "a",
+            "quote": "Birch Chai franchisee-owned kiosk: specific approved site 2 km from Market Gate. Tax-inclusive quote ₹13L cash to open. ₹2L included in that quote buys ingredients used before opening; operating reserve not included."
+          },
+          {
+            "field": "launch",
+            "value": 16,
+            "page": "b",
+            "quote": "Birch Chai kiosk contract: owner commitment 16 h/week during opening and 6 after, with manager and relief cover."
+          },
+          {
+            "field": "steady",
+            "value": 6,
+            "page": "b",
+            "quote": "Birch Chai kiosk contract: owner commitment 16 h/week during opening and 6 after, with manager and relief cover."
+          }
+        ]
+      }
+    ]
+  },
+  "station": {
+    "budget": 21,
+    "reserve": 4,
+    "radius": 3,
+    "launch": 14,
+    "steady": 6,
+    "pages": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "offers": [
+      {
+        "id": "Cedar Tea Jaipur",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "a",
+            "quote": "Cedar Tea Jaipur advertises city-level inquiries. Its tea cart is franchisee-owned; tea cart price, approved address and staffing terms are not stated."
+          }
+        ]
+      }
+    ]
+  },
+  "river": {
+    "budget": 34,
+    "reserve": 6,
+    "radius": 3,
+    "launch": 10,
+    "steady": 8,
+    "pages": [
+      "a",
+      "b",
+      "c"
+    ],
+    "offers": [
+      {
+        "id": "Ash Coffee takeaway",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "a",
+            "quote": "Ash Coffee signed exact-site approval within 2 km of River Square for franchisee-owned takeaway; complete tax-inclusive ₹25L opening quote, not including reserve."
+          },
+          {
+            "field": "site",
+            "value": 2,
+            "page": "a",
+            "quote": "Ash Coffee signed exact-site approval within 2 km of River Square for franchisee-owned takeaway; complete tax-inclusive ₹25L opening quote, not including reserve."
+          },
+          {
+            "field": "opening",
+            "value": 25,
+            "page": "a",
+            "quote": "Ash Coffee signed exact-site approval within 2 km of River Square for franchisee-owned takeaway; complete tax-inclusive ₹25L opening quote, not including reserve."
+          },
+          {
+            "field": "launch",
+            "value": 21,
+            "page": "b",
+            "quote": "Ash Coffee takeaway contract at River Square requires the owner 21 h/week at launch, then 6 h/week with a named duty manager and relief staff."
+          },
+          {
+            "field": "steady",
+            "value": 6,
+            "page": "b",
+            "quote": "Ash Coffee takeaway contract at River Square requires the owner 21 h/week at launch, then 6 h/week with a named duty manager and relief staff."
+          }
+        ]
+      }
+    ]
+  },
+  "harbor": {
+    "budget": 30,
+    "reserve": 5,
+    "radius": 5,
+    "launch": 20,
+    "steady": 10,
+    "pages": [
+      "a",
+      "b",
+      "c"
+    ],
+    "offers": [
+      {
+        "id": "Alder Bakery franchisee-owned bakery counter",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "b",
+            "quote": "Alder Bakery franchisee-owned bakery counter: site 4 km away approved in writing; complete opening quote ₹24L excluding reserve. Paid manager and named relief; owner contract 16 h/week at launch and 8 afterward."
+          },
+          {
+            "field": "site",
+            "value": 4,
+            "page": "b",
+            "quote": "Alder Bakery franchisee-owned bakery counter: site 4 km away approved in writing; complete opening quote ₹24L excluding reserve. Paid manager and named relief; owner contract 16 h/week at launch and 8 afterward."
+          },
+          {
+            "field": "opening",
+            "value": 24,
+            "page": "b",
+            "quote": "Alder Bakery franchisee-owned bakery counter: site 4 km away approved in writing; complete opening quote ₹24L excluding reserve. Paid manager and named relief; owner contract 16 h/week at launch and 8 afterward."
+          },
+          {
+            "field": "launch",
+            "value": 16,
+            "page": "b",
+            "quote": "Alder Bakery franchisee-owned bakery counter: site 4 km away approved in writing; complete opening quote ₹24L excluding reserve. Paid manager and named relief; owner contract 16 h/week at launch and 8 afterward."
+          },
+          {
+            "field": "steady",
+            "value": 8,
+            "page": "b",
+            "quote": "Alder Bakery franchisee-owned bakery counter: site 4 km away approved in writing; complete opening quote ₹24L excluding reserve. Paid manager and named relief; owner contract 16 h/week at launch and 8 afterward."
+          }
+        ]
+      },
+      {
+        "id": "Willow",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "capital_only",
+            "page": "a",
+            "quote": "Willow homepage: ‘you invest, we run it’. Exact programme terms: Willow owns and chooses each site; the investor supplies capital; advertised payouts depend on business performance. No Harbor Plaza site confirmed."
+          }
+        ]
+      }
+    ]
+  },
+  "garden": {
+    "budget": 30,
+    "reserve": 6,
+    "radius": 4,
+    "launch": 18,
+    "steady": 8,
+    "pages": [
+      "a",
+      "b",
+      "c"
+    ],
+    "offers": [
+      {
+        "id": "Juniper Café franchisee-owned kiosk",
+        "rows": [
+          {
+            "field": "ownership",
+            "value": "owned",
+            "page": "a",
+            "quote": "Juniper Café franchisee-owned kiosk: dated notice closes all new kiosk territories within 4 km of Garden Junction; existing stores remain open."
+          },
+          {
+            "field": "site",
+            "value": "closed",
+            "page": "a",
+            "quote": "Juniper Café franchisee-owned kiosk: dated notice closes all new kiosk territories within 4 km of Garden Junction; existing stores remain open."
+          }
+        ]
+      }
+    ]
+  }
+}

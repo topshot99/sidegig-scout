@@ -1,0 +1,337 @@
+{
+  "terrace": {
+    "opening_ceiling": 18,
+    "offers": [
+      {
+        "offer": "Elm Tea Express",
+        "disposition": "fit",
+        "gates": {
+          "ownership": {
+            "status": "pass",
+            "value": "owned",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "pass",
+            "value": 3,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "opening": {
+            "status": "pass",
+            "value": 16,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "launch": {
+            "status": "pass",
+            "value": 14,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "steady": {
+            "status": "pass",
+            "value": 5,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          }
+        },
+        "next_check": "confirm terms before paying"
+      }
+    ]
+  },
+  "market": {
+    "opening_ceiling": 12,
+    "offers": [
+      {
+        "offer": "Birch Chai kiosk",
+        "disposition": "no fit",
+        "gates": {
+          "ownership": {
+            "status": "pass",
+            "value": "owned",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "pass",
+            "value": 2,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "opening": {
+            "status": "fail",
+            "value": 13,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "launch": {
+            "status": "pass",
+            "value": 16,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "steady": {
+            "status": "pass",
+            "value": 6,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          }
+        },
+        "next_check": "opening"
+      }
+    ]
+  },
+  "station": {
+    "opening_ceiling": 17,
+    "offers": [
+      {
+        "offer": "Cedar Tea Jaipur",
+        "disposition": "unverified",
+        "gates": {
+          "ownership": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "site": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "opening": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "launch": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "steady": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          }
+        },
+        "next_check": "ownership"
+      }
+    ]
+  },
+  "river": {
+    "opening_ceiling": 28,
+    "offers": [
+      {
+        "offer": "Ash Coffee takeaway",
+        "disposition": "no fit",
+        "gates": {
+          "ownership": {
+            "status": "pass",
+            "value": "owned",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "pass",
+            "value": 2,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "opening": {
+            "status": "pass",
+            "value": 25,
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "launch": {
+            "status": "fail",
+            "value": 21,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "steady": {
+            "status": "pass",
+            "value": 6,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          }
+        },
+        "next_check": "launch"
+      }
+    ]
+  },
+  "harbor": {
+    "opening_ceiling": 25,
+    "offers": [
+      {
+        "offer": "Alder Bakery franchisee-owned bakery counter",
+        "disposition": "fit",
+        "gates": {
+          "ownership": {
+            "status": "pass",
+            "value": "owned",
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "pass",
+            "value": 4,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "opening": {
+            "status": "pass",
+            "value": 24,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "launch": {
+            "status": "pass",
+            "value": 16,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          },
+          "steady": {
+            "status": "pass",
+            "value": 8,
+            "pages": [
+              "b"
+            ],
+            "conflict": false
+          }
+        },
+        "next_check": "confirm terms before paying"
+      },
+      {
+        "offer": "Willow",
+        "disposition": "no fit",
+        "gates": {
+          "ownership": {
+            "status": "fail",
+            "value": "capital_only",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "opening": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "launch": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "steady": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          }
+        },
+        "next_check": "ownership"
+      }
+    ]
+  },
+  "garden": {
+    "opening_ceiling": 24,
+    "offers": [
+      {
+        "offer": "Juniper Café franchisee-owned kiosk",
+        "disposition": "no fit",
+        "gates": {
+          "ownership": {
+            "status": "pass",
+            "value": "owned",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "site": {
+            "status": "fail",
+            "value": "closed",
+            "pages": [
+              "a"
+            ],
+            "conflict": false
+          },
+          "opening": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "launch": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          },
+          "steady": {
+            "status": "unknown",
+            "value": null,
+            "pages": [],
+            "conflict": false
+          }
+        },
+        "next_check": "site"
+      }
+    ]
+  }
+}

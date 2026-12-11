@@ -1,0 +1,107 @@
+{
+  "pune": {
+    "docs": {
+      "offer": "2bbb42dbe2",
+      "site": "764fe63d94",
+      "cost": "6e5956e212",
+      "staff": "3a1a4aeeef"
+    },
+    "decisive": [
+      "offer",
+      "site",
+      "cost",
+      "staff"
+    ],
+    "kind": "posit"
+  },
+  "kochi": {
+    "docs": {
+      "offer": "cf915ef59d",
+      "site": "ef95e5fb26",
+      "cost": "22582f31a1",
+      "staff": "90270f7a1a"
+    },
+    "decisive": [
+      "site"
+    ],
+    "kind": "site"
+  },
+  "jaipur": {
+    "docs": {
+      "offer": "fbfb98d68a",
+      "site": "77cc98051c",
+      "cost": "ce2bd2a4c6",
+      "staff": "47ae9e2f63"
+    },
+    "decisive": [
+      "cost"
+    ],
+    "kind": "capital"
+  },
+  "indore": {
+    "docs": {
+      "offer": "31cd4ad061",
+      "site": "777aa9f032",
+      "cost": "7c924d768d",
+      "staff": "f416dc7aff"
+    },
+    "decisive": [
+      "offer",
+      "site",
+      "cost",
+      "staff"
+    ],
+    "kind": "posit"
+  },
+  "bengaluru": {
+    "docs": {
+      "offer": "eaf254a7ff",
+      "site": "61ca502c3a",
+      "cost": "f4a5ef7d1b",
+      "staff": "d286c00f42"
+    },
+    "decisive": [
+      "staff"
+    ],
+    "kind": "launch"
+  },
+  "mumbai": {
+    "docs": {
+      "offer": "f417db9ca7",
+      "site": "b6b6abdf51",
+      "cost": "9aea1e81b7",
+      "staff": "90ee3bd7fe"
+    },
+    "decisive": [
+      "offer"
+    ],
+    "kind": "ownership"
+  },
+  "lucknow": {
+    "docs": {
+      "offer": "ff118fd18c",
+      "site": "e0af772687",
+      "cost": "c1d4bc0a71",
+      "staff": "99d2949526"
+    },
+    "decisive": [
+      "site"
+    ],
+    "kind": "unknown"
+  },
+  "ahmedabad": {
+    "docs": {
+      "offer": "a409c884ba",
+      "site": "f41588516f",
+      "cost": "733ec1cfc6",
+      "staff": "5f345e4835"
+    },
+    "decisive": [
+      "offer",
+      "site",
+      "cost",
+      "staff"
+    ],
+    "kind": "posit"
+  }
+}

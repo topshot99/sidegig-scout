@@ -1,0 +1,9 @@
+{
+  "checks_possible_per_arm": 48,
+  "correct_checks": {
+    "ordinary": 43,
+    "skill": 45,
+    "runner": 46
+  },
+  "runner_relative_to_ordinary": 0.06976744186046502
+}

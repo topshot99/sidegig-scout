@@ -1,0 +1,7 @@
+# Named-chain calibration: Delhi to Jaipur, 9 December 2026
+
+One matched development case, not a confirmatory benchmark or standalone Copilot product test. Compared ordinary assistance with the revised restaurant skill on The Waffle Co., Wafflesome, and Xero Degrees near World Trade Park. The prompt capped total available cash at ₹45 lakh, including an ₹8 lakh reserve, and owner time at 12 hours/week for launch and 5 ongoing, with no owner shifts. Each arm used three searches and four fetch attempts. Wafflesome was blocked on the attempted fetch in both arms. No outreach took place.
+
+Both arms ranked The Waffle Co. first as a lead, set aside the documented standard Xero café on capital, and verified no fit. The ordinary arm found a third-party lead for Jaipur presence; the skill better separated launch and ongoing workload unknowns. Neither arm opened [The Waffle Co.’s official locator](https://thewaffleco.in/our-cafe/). A separate source check found it afterward; that evidence was not credited to either arm. An address listed by a brand is evidence of listed presence, not of available territory or approval to open.
+
+Next experiment: for named chains, try the official locator and exact franchise offer before directories when feasible. Test whether that finds more decision-changing local evidence without inventing availability, comparing against both ordinary assistance and the current skill. The policy was not implemented or rerun in this calibration.
