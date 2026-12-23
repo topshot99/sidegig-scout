@@ -1,0 +1,10 @@
+[
+ {"id":"ngp-chai-6L","city":"Nagpur","budget_inr":600000,"hours_per_week":40,"preference":"tea / chai kiosk, owner-run"},
+ {"id":"surat-veg-qsr-15L","city":"Surat","budget_inr":1500000,"hours_per_week":20,"preference":"pure-veg QSR"},
+ {"id":"cbe-coffee-12L","city":"Coimbatore","budget_inr":1200000,"hours_per_week":10,"preference":"coffee kiosk or small cafe, manager-run"},
+ {"id":"bhopal-qsr-25L","city":"Bhopal","budget_inr":2500000,"hours_per_week":15,"preference":"QSR (burger, pizza, momo, rolls)"},
+ {"id":"vizag-dessert-10L","city":"Visakhapatnam","budget_inr":1000000,"hours_per_week":25,"preference":"dessert, waffle, ice cream or shakes"},
+ {"id":"ddn-cafe-35L","city":"Dehradun","budget_inr":3500000,"hours_per_week":5,"preference":"sit-down cafe, manager-run; check any assured-return investor offers"},
+ {"id":"nashik-kiosk-4L","city":"Nashik","budget_inr":400000,"hours_per_week":45,"preference":"food kiosk or cart, owner-run"},
+ {"id":"mysuru-dining-50L","city":"Mysuru","budget_inr":5000000,"hours_per_week":10,"preference":"casual dining or pizza, manager-run"}
+]
