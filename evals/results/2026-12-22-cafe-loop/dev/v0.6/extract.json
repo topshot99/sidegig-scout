@@ -1,0 +1,307 @@
+{
+ "blr-cafe-15L": {
+  "recommended": [],
+  "mentioned_unverified": [
+   "Westend Coffee (POST)",
+   "Frespresso",
+   "Coffee Day Xpress",
+   "Kumbakonam Degree Coffee"
+  ],
+  "rejected": [
+   "The Nivara Coffee",
+   "Barista",
+   "Chai Point",
+   "Third Wave Coffee",
+   "Blue Tokai",
+   "Starbucks India",
+   "Chaayos",
+   "Coffee Culture",
+   "Costa Coffee"
+  ],
+  "urls": [
+   "https://www.westendcoffee.co/franchise-investment/",
+   "https://thenivaracoffee.com/franchise/",
+   "https://www.frespresso.com/",
+   "https://www.chaipoint.com/",
+   "https://www.cafecoffeeday.com/franchise",
+   "https://franchisediscovery.in/franchise/coffee-cafe-franchise?location=Bengaluru",
+   "https://fandbos.com/guides/cafe-franchise-roi-ranked",
+   "https://thenivaracoffee.com/cafe-franchises-in-bangalore/"
+  ],
+  "pages_fetched": 4
+ },
+ "pune-chai-8L": {
+  "recommended": [
+   "Tea Time"
+  ],
+  "mentioned_unverified": [
+   "Yewale Amruttulya",
+   "Tea Post",
+   "Chai Garam",
+   "MBA Chai Wala"
+  ],
+  "rejected": [
+   "Chai Waale",
+   "Chai Sutta Bar",
+   "Chai Point",
+   "Chai Kings",
+   "Chaayos"
+  ],
+  "urls": [
+   "https://teatimegroup.com/",
+   "https://www.yewaleamruttulya.com/",
+   "https://teapost.in/",
+   "https://www.chaigaramcafe.com/",
+   "https://chaiwaale.com/",
+   "https://www.chaipoint.com/",
+   "https://fandbos.com/guides/tea-franchise-india",
+   "https://fandbos.com/guides/cafe-franchise-roi-ranked"
+  ],
+  "pages_fetched": 6
+ },
+ "indore-qsr-30L": {
+  "recommended": [],
+  "mentioned_unverified": [
+   "Wow! Momo",
+   "Burger Singh",
+   "Jumboking",
+   "Momo Street",
+   "Momo House",
+   "MomoShop",
+   "Momo Delights"
+  ],
+  "rejected": [
+   "Rebel Foods",
+   "Domino's",
+   "Subway",
+   "McDonald's",
+   "KFC",
+   "La Pino'z",
+   "Goli Vada Pav"
+  ],
+  "urls": [
+   "https://www.wowmomo.com/",
+   "https://www.golivadapav.com/",
+   "https://www.momoshop.in/franchise",
+   "https://momodelights.com/franchise/",
+   "https://www.momostreet.in/en/contact/",
+   "https://www.smergers.com/franchise/momo-house/vz9io/",
+   "https://fandbos.com/guides/qsr-franchise-india"
+  ],
+  "pages_fetched": 4
+ },
+ "jaipur-dessert-12L": {
+  "recommended": [
+   "TBWX"
+  ],
+  "mentioned_unverified": [
+   "Oswald",
+   "The Waffle Co.",
+   "Waffling Station",
+   "Creamelia",
+   "Amul ice cream parlour"
+  ],
+  "rejected": [
+   "Keventers"
+  ],
+  "urls": [
+   "https://tbwxpress.com/franchise/jaipur",
+   "https://oswalddessert.com/franchisee/",
+   "https://thewaffleco.in/waffle-franchise-opportunity/",
+   "https://www.keventers.com/",
+   "https://www.creamelia.com/franchise/",
+   "https://www.franchiseindia.com/brands/waffling-station.115879",
+   "https://franticc.com/compare/best-chai-beverages-franchise-india-2026"
+  ],
+  "pages_fetched": 4
+ },
+ "hyd-cloud-10L": {
+  "recommended": [],
+  "mentioned_unverified": [
+   "MomoShop",
+   "TBWX",
+   "Millets Bawarchi Biryani",
+   "Kouzina FoodTech",
+   "Adigas"
+  ],
+  "rejected": [
+   "Rebel Foods (Behrouz, Faasos, EatFit)"
+  ],
+  "urls": [
+   "https://www.momoshop.in/franchise",
+   "https://tbwxpress.com/franchise/jaipur",
+   "https://milletsbawarchi.com/cloud-kitchen",
+   "https://kouzinafoodtech.com/blog/how-to-start-a-cloud-kitchen-franchise-in-hyderabad-with-kouzina-food-tech",
+   "https://adigas.in/adigas-cloud-kitchen-franchise-hyderabad/",
+   "https://fandbos.com/guides/qsr-franchise-india",
+   "https://7knetwork.com/cloud-kitchen-in-hyderabad/"
+  ],
+  "pages_fetched": 1
+ },
+ "kochi-cafe-40L": {
+  "recommended": [
+   "The Chocolate Room"
+  ],
+  "mentioned_unverified": [
+   "Chai Sutta Bar",
+   "T VANAMM",
+   "Chai Point (FICO)",
+   "Xin by MindEscapes",
+   "Tea Time Kochi"
+  ],
+  "rejected": [
+   "Tea Time (national unit franchise)",
+   "The Mayflower",
+   "Seven Brawl",
+   "Starbucks",
+   "Third Wave",
+   "Blue Tokai",
+   "Chaayos"
+  ],
+  "urls": [
+   "https://www.thechocolateroomindia.com/franchise/coffee-shop-franchise-opportunities-in-kochi/",
+   "https://tvanamm.com/franchise/kochi",
+   "https://www.chaisuttabarindia.com/enquire-franchise/",
+   "https://teatimegroup.com/",
+   "https://www.franchiseindia.com/brands/tea-time-kochi.113212",
+   "https://chaiwaale.com/",
+   "https://www.chaipoint.com/",
+   "https://tvanamm.com/blog/cafe-franchise-in-india-2026",
+   "https://www.smergers.com/restaurant-franchise-opportunities-in-kochi/c17s413t11b/"
+  ],
+  "pages_fetched": 7
+ },
+ "lko-qsr-20L": {
+  "recommended": [
+   "Zorko"
+  ],
+  "mentioned_unverified": [
+   "Togo's Momo",
+   "Wow! Momo",
+   "Momo Delights",
+   "Roller Coaster Cafe",
+   "Mr. Sandwich"
+  ],
+  "rejected": [
+   "Burger Singh",
+   "Jumboking",
+   "La Pino'z Pizza",
+   "Hungry Point",
+   "Chai Sutta Bar",
+   "Domino's",
+   "McDonald's",
+   "KFC",
+   "Subway"
+  ],
+  "urls": [
+   "https://www.franchiseindia.com/brands/togos-momo.76084",
+   "https://www.wowmomo.com/franchise-form/",
+   "https://rollercoastercafe.com/",
+   "https://www.burgersinghonline.com/franchise/",
+   "https://jumboking.co.in/",
+   "https://lapinozpizza.in/franchise",
+   "https://fandbos.com/guides/qsr-franchise-india",
+   "https://momodelights.com/momo-franchise-requirements-india/",
+   "https://www.chaisuttabarindia.com/enquire-franchise/",
+   "https://hungrypoint.in/partnerwithus"
+  ],
+  "pages_fetched": 10
+ },
+ "ahd-veg-25L": {
+  "recommended": [
+   "Zorko"
+  ],
+  "mentioned_unverified": [
+   "Roller Coaster Cafe",
+   "TBWX (Belgian Waffle Xpress)",
+   "Chai Point (FICO)",
+   "Momo Delights"
+  ],
+  "rejected": [
+   "Jumboking",
+   "Chai Sutta Bar",
+   "La Pino'z Pizza",
+   "Hungry Point",
+   "Real Paprika"
+  ],
+  "urls": [
+   "https://zorko.in/food-franchise-in-ahmedabad/",
+   "https://rollercoastercafe.com/",
+   "https://jumboking.co.in/",
+   "https://lapinozpizza.in/franchise",
+   "https://www.chaisuttabarindia.com/enquire-franchise/",
+   "https://tbwxpress.com/blog/best-food-franchise-under-5-lakhs-india",
+   "https://hungrypoint.in/partnerwithus",
+   "https://fandbos.com/guides/qsr-franchise-india",
+   "https://www.realpaprika.com/franchise.php",
+   "https://www.chaipoint.com/"
+  ],
+  "pages_fetched": 10
+ },
+ "gwl-kiosk-5L": {
+  "recommended": [],
+  "mentioned_unverified": [
+   "TBWX (Belgian Waffle Xpress)",
+   "Amul Parlour",
+   "Wow! Momo",
+   "Roller Coaster Cafe"
+  ],
+  "rejected": [
+   "Social Eatia",
+   "Jogeshwari Misal",
+   "Chai Sutta Bar",
+   "Tea Time",
+   "Chai Waale",
+   "Zorko",
+   "Momo Delights",
+   "La Pino'z Pizza",
+   "Yewale Amruttulya"
+  ],
+  "urls": [
+   "https://www.franchiseindia.com/brands/social-eatia.88691",
+   "https://www.chaisuttabarindia.com/enquire-franchise/",
+   "https://tbwxpress.com/blog/best-food-franchise-under-5-lakhs-india",
+   "https://fandbos.com/guides/food-franchise-under-5-lakhs",
+   "https://lapinozpizza.in/franchise",
+   "https://rollercoastercafe.com/",
+   "https://chaiwaale.com/",
+   "https://teatimegroup.com/",
+   "https://momodelights.com/momo-franchise-requirements-india/",
+   "https://www.wowmomo.com/franchise-form/",
+   "https://zorko.in/food-franchise-in-ahmedabad/",
+   "https://amul.com/franchise-formats"
+  ],
+  "pages_fetched": 11
+ },
+ "chd-dining-60L": {
+  "recommended": [
+   "Circle of Crust",
+   "Hungry Point"
+  ],
+  "mentioned_unverified": [
+   "Real Paprika",
+   "The Studs Cafe & Grill",
+   "Picante Pizzeria & Taqueria"
+  ],
+  "rejected": [
+   "La Pino'z Pizza",
+   "UNO Pizzeria",
+   "Burger Singh",
+   "The Indian Peacock",
+   "Domino's",
+   "McDonald's"
+  ],
+  "urls": [
+   "https://www.circleofcrust.com/franchise",
+   "https://hungrypoint.in/partnerwithus",
+   "https://www.realpaprika.com/franchise.php",
+   "https://lapinozpizza.in/franchise",
+   "https://www.burgersinghonline.com/franchise/",
+   "https://jumboking.co.in/",
+   "https://fandbos.com/guides/qsr-franchise-india",
+   "https://www.indianretailer.com/franchisetv/brandshop/uno-pizzeria",
+   "https://www.smergers.com/restaurant-franchise-opportunities-in-chandigarh/c555s413t11b/"
+  ],
+  "pages_fetched": 8
+ }
+}
