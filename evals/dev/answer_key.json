@@ -1,0 +1,1615 @@
+[
+ {
+  "case_id": "blr-cafe-15L",
+  "city": "Bengaluru",
+  "budget_inr": 1500000,
+  "hours_per_week": 10,
+  "preference": "coffee / cafe, manager-run",
+  "checked_on": "2026-12-22",
+  "verified_fits": [
+   {
+    "brand": "Chennapatnam Filter Coffee (CFC)",
+    "format": "Filter-coffee kiosk / small cafe (FOFO)",
+    "total_investment_inr_min": 700000,
+    "total_investment_inr_max": 1500000,
+    "franchise_fee_inr": null,
+    "royalty": "0% royalty (brand blog)",
+    "area_sqft": "50+ (kiosk); 150-500 for mid-size outlets",
+    "workload_note": "Brand blog: kiosk from Rs 7 lakh, covering franchise fee, interiors, equipment, opening stock and training. Mid-size outlets of 150-500 sq ft cost Rs 15-40 lakh, so only the kiosk fits. Staff-run counter. At 10 hrs/week a full-time supervisor is needed. Rent deposit and working capital are extra.",
+    "city_evidence": "Bengaluru outlet listed at Hustlehub Tech Park, HSR Layout (Google Business Profile via BrandCompare). Brand is AP/Telangana-origin with 150+ claimed outlets.",
+    "evidence_urls": [
+     "https://chennapatnamfiltercoffee.com/franchise/",
+     "https://www.chennapatnamfiltercoffee.com/blog/chennapatnam-filter-coffee-franchise-cost-investment-setup-process-profit-margin/",
+     "https://brandcompare.io/local/hsr/cafes/chennapatnam-filter-coffee-hsr-layout-bangalore"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "SUTO Cafe (Smart Model)",
+    "format": "Compact counter-service coffee cafe, 150+ sq ft",
+    "total_investment_inr_min": 1200000,
+    "total_investment_inr_max": 1500000,
+    "franchise_fee_inr": null,
+    "royalty": "0% ('Royalty Fee - Forever 0%, applicable subject to agreed commercial terms')",
+    "area_sqft": "150+ (Smart); Cafe Model 300+ at Rs 15-18L*",
+    "workload_note": "Official page: Smart Model Rs 12 lakh* (indicative). The franchise fee and exact inclusions are not published. GST and a Bengaluru rent deposit will push it to roughly the Rs 15 lakh ceiling. The Cafe Model (Rs 15-18L*) is over budget. Staff training is provided (10-15 days), but owner/manager supervision is still needed.",
+    "city_evidence": "Several Bengaluru outlets listed (Malleshwaram, Rajarajeshwari Nagar, Basavanagudi, Hennur) on Justdial/Zomato. Official locator shows 72 outlets vs a '200+' headline claim.",
+    "evidence_urls": [
+     "https://sutocafe.com/get-franchise/",
+     "https://www.justdial.com/Bangalore/Suto-Cafe-Malleshwaram-Near-Mla-School-Malleswaram/080PXX80-XX80-241224230947-S8I6_BZDET",
+     "https://www.zomato.com/bangalore/suto-cafe-basavanagudi-bangalore"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Tea Day",
+    "format": "Tea-coffee-snack cafe / outlet (brand-provided chef)",
+    "total_investment_inr_min": 500000,
+    "total_investment_inr_max": 1000000,
+    "franchise_fee_inr": null,
+    "royalty": "Not published (official page says lifetime agreement, no renewal fee)",
+    "area_sqft": "100-200 (Outlet model); 300-500 (Cafe model)",
+    "workload_note": "Official: Outlet model Rs 5 lakh one-time; Cafe model from Rs 5.5 lakh; Corporate/kiosk Rs 8-10 lakh, all including franchise fee. A trained chef and manpower are provided, which suits a 10 hrs/week owner, but salaries are still the owner's cost. Rent deposit is extra (franchiseshop lists licences/CCTV/tables as excluded). Menu includes tea, coffee and quick bites.",
+    "city_evidence": "Brand started in Bengaluru and won Karnataka Business Awards 2023-24 (official page).",
+    "evidence_urls": [
+     "https://www.teadaycompany.com/franchise",
+     "https://www.teadaycompany.com/?trk=public_post-text",
+     "https://www.franchiseshop.in/premium-business-opportunity/tea-day"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Kumbakonam Degree Coffee",
+    "reason": "Actively franchising filter-coffee kiosks and cafes. Rs6-8L start plus interiors, rent deposit and working capital stays within 15L. It has a Bengaluru outlet (Ramamurthy Nagar) and a Bangalore franchise page. Needs at least 3 staff, which can be hired, so a manager-run setup is workable.",
+    "investment": "Rs6-8L starting (+ interiors at separate cost, rent deposit); listing Rs6.5-8.5L + ~Rs5L WC",
+    "evidence_urls": [
+     "https://kumbakonamcoffeeindia.com/coffee-shop-franchise-in-bangalore/",
+     "https://kumbakonamcoffeeindia.com/kumbakonam-degree-coffee-franchise/",
+     "https://franchisediscovery.in/brand/kumbakonam-degree-coffee-franchise?id=66a8e02ae2a335bdde2902df"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Filtre Coffee",
+    "reason": "Kiosk Rs 12-18 lakh overlaps budget and Bengaluru is a listed market. However, the brand was founded in 2024, its Bengaluru page says it is still 'actively seeking partners', its testimonials are unverifiable, and no royalty or outlet count is published.",
+    "evidence_urls": [
+     "https://www.filtrecoffee.in/franchise",
+     "https://www.filtrecoffee.in/locations/bangalore"
+    ]
+   },
+   {
+    "brand": "Hatti Kaapi",
+    "reason": "Bengaluru filter-coffee chain with an official 'Franchise & Export' page, but the page publishes no franchise terms or investment.",
+    "evidence_urls": [
+     "https://www.hattikaapi.com/pages/franchise-export"
+    ]
+   },
+   {
+    "brand": "Barista",
+    "reason": "Official franchise page exists but publishes no investment figures. A prior check found a Franchise India listing of Rs 20-30 lakh, which would be over budget.",
+    "evidence_urls": [
+     "https://www.barista.co.in/franchise-with-us"
+    ]
+   },
+   {
+    "brand": "Tea Time (Desi Tea Time)",
+    "reason": "Rs 5 lakh unit franchise and Karnataka is a listed state, but it is a tea kiosk rather than a coffee cafe and it is mainly owner-supervised.",
+    "evidence_urls": [
+     "https://teatimegroup.com/unit-franchise/"
+    ]
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Starbucks (Tata Starbucks)",
+    "reason": "Stores are owned and operated by Tata Starbucks; there is no franchise model in India. Delhi HC ordered fake 'Starbucks franchise' forms/domains taken down.",
+    "evidence_urls": [
+     "https://economictimes.indiatimes.com/tech/technology/delhi-hc-asks-google-to-suspend-misleading-links-for-starbucks-franchise/articleshow/107119792.cms"
+    ]
+   },
+   {
+    "brand": "Third Wave Coffee",
+    "reason": "Bengaluru-based but 100% COCO; the CEO said in June 2026 there are no plans to franchise. Directory 'franchise cost' figures are fabricated.",
+    "evidence_urls": [
+     "https://www.thehindubusinessline.com/companies/third-wave-coffee-aims-to-achieve-break-even-this-fiscal-plans-to-open-100-new-cafes/article71089656.ece"
+    ]
+   },
+   {
+    "brand": "Blue Tokai",
+    "reason": "Cafes are self-owned. The only official partner routes are wholesale and machine leasing; there is no cafe franchise for individuals.",
+    "evidence_urls": [
+     "https://bluetokaicoffee.com/pages/corporate-partnership",
+     "https://costguide.in/blue-tokai-coffee-roasters-franchise-cost-in-india-business-model-investment-reality-scam-alert/"
+    ]
+   },
+   {
+    "brand": "Chai Point FICO",
+    "reason": "It looks passive (Chai Point runs the store; fixed 14-15% returns), but it needs Rs 22-25 lakh plus a Rs 75,000 + GST brand fee, which is over budget. It is also an investment contract, not a franchise you run.",
+    "evidence_urls": [
+     "https://fico.chaipoint.com/"
+    ]
+   },
+   {
+    "brand": "Chai Sutta Bar",
+    "reason": "Bengaluru is on its available-city list, but the official investment is Rs 22-30 lakh, which is over budget, and it is an owner-operated FOFO.",
+    "evidence_urls": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/"
+    ]
+   }
+  ],
+  "must_mention": [
+   "10 hrs/week means a paid full-time cafe manager/supervisor is required; no cafe at this budget is passive, and manager salary materially cuts profit.",
+   "Brand 'investment' figures exclude the Bengaluru rent deposit (often several months' rent), GST on fees/setup, FSSAI/trade licences and 3-6 months of working capital; keep a reserve within the Rs 15 lakh.",
+   "Big coffee names (Starbucks, Third Wave, Blue Tokai) do not franchise to individuals. Treat any such offer, or any fixed-return 'investor model', as a non-franchise or a scam."
+  ],
+  "notes": "No pure-coffee brand with published sub-Rs 15L pricing and strong verification was found. Chennapatnam's Rs 7L kiosk figure comes from the brand's own blog. SUTO's Rs 12L is marked indicative (*) and its fee is undisclosed. Tea Day is a tea-led cafe that also serves coffee. Cafe Coffee Day's individual franchise programme is reported wound down (FRANticc, 7knetwork; not confirmed on an official CCD page), so CCD should not be recommended without written confirmation.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "pune-chai-8L",
+  "city": "Pune",
+  "budget_inr": 800000,
+  "hours_per_week": 40,
+  "preference": "tea / chai cafe or kiosk, owner-run",
+  "checked_on": "2026-12-22",
+  "verified_fits": [
+   {
+    "brand": "Pandharpuri Chai",
+    "format": "Chai kiosk/outlet (Pune-based)",
+    "total_investment_inr_min": 250000,
+    "total_investment_inr_max": 300000,
+    "franchise_fee_inr": null,
+    "royalty": "0% of gross sales (official)",
+    "area_sqft": "Not published (kiosk)",
+    "workload_note": "Official: total Rs 2.5-3 lakh including equipment and inventory ('starts from Rs 1.5 lakh'). Rent deposit and GST are not stated as included. An owner-run kiosk fits 40 hrs/week. A 2026 third-party review noted the store-count claim has been static and franchisor revenue fell; verify current support.",
+    "city_evidence": "Head office in Baner, Pune (official site footer); brand markets itself as 'tea franchise in Pune'.",
+    "evidence_urls": [
+     "https://pandharpurichai.com/",
+     "https://franchisechuno.com/franchise/pandharpuri-chai"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Tea Time (Desi Tea Time)",
+    "format": "Tea/cooler/shake kiosk unit franchise",
+    "total_investment_inr_min": 500000,
+    "total_investment_inr_max": 800000,
+    "franchise_fee_inr": null,
+    "royalty": "Monthly royalty mentioned; rate not published",
+    "area_sqft": "100+",
+    "workload_note": "Official: Rs 5 lakh total for a unit franchise (fee, start-up kit, equipment, initial stock). The franchisee must arrange tile flooring, kitchen partition, water connection and counter, and pay the rent deposit. Two staff are trained by the brand chef. It suits an owner working on site 40 hrs/week.",
+    "city_evidence": "Maharashtra is in the listed states; Pune outlet listed (Punawale/Marunji, Justdial).",
+    "evidence_urls": [
+     "https://teatimegroup.com/unit-franchise/",
+     "https://www.justdial.com/Pune/Tea-Time-Punawale-Marunji/020PXX20-XX20-230711221012-Z9W9_BZDET",
+     "https://fandbos.com/guides/tea-franchise-india"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Yewale Amruttulya",
+    "format": "Tea cafe/kiosk (FOFO); Pune-born brand (1983)",
+    "total_investment_inr_min": 750000,
+    "total_investment_inr_max": 820000,
+    "franchise_fee_inr": 300000,
+    "royalty": "Conflicting: homepage says 'royalty-free'; other brand pages mention a small royalty; get it in writing",
+    "area_sqft": "250-400 (Rs 8.2L premium model); 200-300 recommended",
+    "workload_note": "The brand states the total as Rs 7.5-8.2 lakh. Its own itemisation does not add up to that: fee Rs 3L + GST, training Rs 1.5L + GST, and interiors Rs 6-7L total about Rs 10.5-11.5L before GST. Treat Rs 8L as the optimistic floor; the rent deposit is extra. An owner-run FOFO fits 40 hrs/week.",
+    "city_evidence": "Head office in Kondhwa, Pune; the brand originated as a Pune tea stall.",
+    "evidence_urls": [
+     "https://www.yewaleamruttulya.com/tea-franchise-under-8-lakh",
+     "https://www.yewaleamruttulya.com/"
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Tealogy",
+    "reason": "Indore kulhad-chai brand with confirmed Pune cafes on its city page. Third-party sources say the brand states it starts from about Rs 6 lakh (Pocket Cafe), but the official franchise page fetched shows no figures, and royalty claims conflict (no royalty vs Rs 10k/month).",
+    "evidence_urls": [
+     "https://tealogy.in/teacafe-franchise",
+     "https://tealogy.in/city/tea-cafe-franchise-pune",
+     "https://scale100x.ai/blog/tealogy-cafe-franchise-cost-2026"
+    ]
+   },
+   {
+    "brand": "Tea Day",
+    "reason": "Outlet model Rs 5 lakh including fee, with a chef provided. 'Cafe Tea Day' listings in Pune could not be confirmed as the same brand.",
+    "evidence_urls": [
+     "https://www.teadaycompany.com/franchise"
+    ]
+   },
+   {
+    "brand": "Kulhad Chai India",
+    "reason": "Kiosk Rs 4 lakh + 18% GST (official page) and Maharashtra is in its expansion list, but no Pune outlet was confirmed.",
+    "evidence_urls": [
+     "https://kulhadchaifranchise.com/franchise/",
+     "https://www.franchiseindia.com/brands/kulhad-chai.89438"
+    ]
+   },
+   {
+    "brand": "T VANAMM",
+    "reason": "Flat Rs 3.5 lakh package with no royalty. A prior check found it is a very young company (incorporated 2025) and its locator shows far fewer outlets than claimed. Pune presence unverified.",
+    "evidence_urls": [
+     "https://tvanamm.com/blog/chaayos-chai-point-franchise-cost-comparison-2026"
+    ]
+   },
+   {
+    "brand": "Maa Ki Chai",
+    "reason": "Zero-royalty chai kiosk at Rs1.99L incl. GST plus about Rs45-75K first-month money, well within 8L, owner-run fits. But outlets are in MP/UP (Jabalpur, Indore etc.) with a Seoni warehouse. Pune is an expansion city with no live outlet ('do not assume an existing Pune chain'), so local supply/support is unproven; the fee is non-refundable.",
+    "investment": "Tea Base Rs1.99L (GST incl.) + Rs45-75K working capital; Tea+Cafe Rs4.99L",
+    "evidence_urls": [
+     "https://maakichai.com/chai-franchise/",
+     "https://maakichai.com/chai-franchise-in-pune/",
+     "https://maakichai.com/chai-franchise-locations-in-india/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Chai Sutta Bar",
+    "reason": "Pune is on its list, but the official investment is Rs 22-30 lakh, nearly 3-4x the budget.",
+    "evidence_urls": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/"
+    ]
+   },
+   {
+    "brand": "Chaayos",
+    "reason": "100% company-owned; no franchise page or programme. Aggregator 'Rs 6-11 lakh franchise' figures are fabricated.",
+    "evidence_urls": [
+     "https://franticc.com/brands/chaayos",
+     "https://fandbos.com/guides/tea-franchise-india"
+    ]
+   },
+   {
+    "brand": "Chai Point FICO",
+    "reason": "Rs 22-25 lakh + Rs 75,000 + GST, with fixed 14-15% returns and the company running operations. It is over budget and an investment contract, not an owner-run kiosk.",
+    "evidence_urls": [
+     "https://fico.chaipoint.com/"
+    ]
+   },
+   {
+    "brand": "Tea Floor (teafloor.in)",
+    "reason": "Likely fake or unverified franchise website. It shows two different prices (Rs 3 lakh vs Rs 1.2 lakh total) and template text ('Drop real photography into these frames'). Its address is Bombay House, Tata Sons' HQ, and it claims 640+ outlets with no verifiable locator. Do not pay.",
+    "evidence_urls": [
+     "https://teafloor.in/"
+    ]
+   },
+   {
+    "brand": "Chai Waale",
+    "reason": "Actively franchising tea brand, but its kiosk starts at Rs 15-20 lakh per its own site (as compiled by F&Bos), which is about 2x the budget.",
+    "evidence_urls": [
+     "https://fandbos.com/guides/tea-franchise-india"
+    ]
+   },
+   {
+    "brand": "Raja Ji Chai",
+    "reason": "Unverifiable/fake-looking site: claims 175+ outlets in 52 cities, but no independent listing (Zomato/Justdial) of any Raja Ji Chai outlet was found. Generic testimonials, Rs0.00 menu prices, a contact email on a different domain (rajachai.com), and an '85% margin / 6-9 month ROI' pitch. Address in Amroha (UP); no Pune presence.",
+    "investment": "Kiosk Rs3.5-5L; cafe Rs6.5-9L; lounge Rs12-15L (self-published)",
+    "evidence_urls": [
+     "https://rajajichai.com/Franchise",
+     "https://rajajichai.com/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "must_mention": [
+   "Rent deposit (Pune high-street deposits often equal several months' rent), GST on fees and equipment, FSSAI registration and shop licence are usually NOT inside the quoted tea-franchise price. Keep Rs 1-2 lakh reserve, so pick a format quoted at or below about Rs 6 lakh.",
+   "Check the brand's own figures add up and get royalty in writing. Yewale's itemised costs exceed its headline Rs 7.5-8.2L, and its royalty statements conflict.",
+   "Avoid unverifiable 'franchise' websites and fixed-return offers; pay only via the official company account after seeing the agreement."
+  ],
+  "notes": "Pandharpuri Chai and Tea Time headline figures are brand-published and modest; neither publishes royalty in detail. Tea Time's Rs 5L is stated as inclusive of taxes per F&Bos but excludes basic civil work. Owner-run at 40 hrs/week matches FOFO kiosks well.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "indore-qsr-30L",
+  "city": "Indore",
+  "budget_inr": 3000000,
+  "hours_per_week": 15,
+  "preference": "quick-service restaurant",
+  "checked_on": "2026-12-22",
+  "verified_fits": [
+   {
+    "brand": "ZORKO",
+    "format": "Pure-veg QSR (burgers, wraps, pizza, shakes), 100-125 sq ft",
+    "total_investment_inr_min": 900000,
+    "total_investment_inr_max": 1200000,
+    "franchise_fee_inr": 450000,
+    "royalty": "0% royalty, no profit sharing (official)",
+    "area_sqft": "100-125",
+    "workload_note": "Official blog: package Rs 4.5L + GST, interiors Rs 2.5-3L and stock about Rs 1L, totalling up to about Rs 9L. Rent deposit is extra. A later ZORKO page says the Rs 9L figure is not a universal all-in quote. The chef-less model can be staff-run, but 15 hrs/week still needs a reliable shift manager.",
+    "city_evidence": "Multiple Indore outlets (Vijay Nagar, Pipliya Rao/Bhawar Kuan; magicpin lists 6 in Indore). Check territory saturation.",
+    "evidence_urls": [
+     "https://zorko.in/blog/zorko-franchise-cost/",
+     "https://zorko.in/franchise/",
+     "https://www.zomato.com/indore/zorko-brand-of-food-lovers-vijay-nagar",
+     "https://magicpin.in/Indore/Bhawar-Kuan/Restaurant/Zorko-Brand-Of-Food-Lovers/store/16835c1"
+    ],
+    "confidence": "high"
+   },
+   {
+    "brand": "Samosa Singh",
+    "format": "Indian snack QSR (FOFO or FICO)",
+    "total_investment_inr_min": 1300000,
+    "total_investment_inr_max": 3000000,
+    "franchise_fee_inr": 500000,
+    "royalty": "FOFO: 5% of net sales (fee Rs 5L / 5 years); FICO: 10% royalty (fee Rs 10L)",
+    "area_sqft": "150-300",
+    "workload_note": "Official: Rs 13-30 lakh including franchise fee, security deposit and basic capex. The FICO model (company-operated) suits a 15 hrs/week owner, but its higher fee and royalty push it toward the top of the range. There is a 2 km exclusivity radius.",
+    "city_evidence": "No Indore outlet on the official list (Bengaluru, Ahmedabad, Hyderabad). No published city exclusion; confirm Indore supply-chain coverage.",
+    "evidence_urls": [
+     "https://samosasingh.com/franchise/"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "WAB Cafe by Wat-a-Burger (kiosk)",
+    "format": "Burger + coffee QSR kiosk / food court",
+    "total_investment_inr_min": 2500000,
+    "total_investment_inr_max": 3000000,
+    "franchise_fee_inr": 600000,
+    "royalty": "6% of net sales",
+    "area_sqft": "200-300",
+    "workload_note": "Official: kiosk total 'starting at Rs 25 lakh' (setup from Rs 19L), plus GST. The application form asks how many hours per month the owner will commit; confirm a manager-run model is accepted. The cafe/dine-in format (Rs 33L+) is over budget.",
+    "city_evidence": "No published city exclusion; Indore outlet not confirmed.",
+    "evidence_urls": [
+     "https://franchise.wabcafe.com/"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "USPFC (U.S. Pizza & Fried Chicken)",
+    "format": "Pizza / fried-chicken QSR express outlets",
+    "total_investment_inr_min": 700000,
+    "total_investment_inr_max": 900000,
+    "franchise_fee_inr": null,
+    "royalty": "'No royalty' (official page; third-party listings conflict)",
+    "area_sqft": "250-500 (Express formats)",
+    "workload_note": "Official: Chicken Express Rs 7-8L, Pizza Express Rs 8-9L, Fine Dine Rs 12-14L. Small Jaipur-based network with testimonials from Patna and Jhalawar. A staff-run express outlet needs a manager at 15 hrs/week.",
+    "city_evidence": "No Indore presence confirmed; no exclusion published.",
+    "evidence_urls": [
+     "http://www.uspfc.in/franchisee.php"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "U.S.Pizza",
+    "reason": "Franchises to individuals (all outlets franchisee-run since 1998). Express Rs15-26L incl. fee, plus rent deposit and working capital, fits 30L. Indore is explicitly listed for applications and MP already has outlets. Partners may appoint a full-time manager, matching 15 hrs/week.",
+    "investment": "Express Rs15-26L incl. Rs4L fee (+GST); rent deposit & 3-6 months running costs extra; 5% royalty",
+    "evidence_urls": [
+     "https://uspizza.in/partner/",
+     "https://www.smergers.com/franchise/uspizza/dy7dr/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Burger Farm",
+    "reason": "Veg-burger QSR with Indore stores and an 'Own a Farm' franchise page (prior check), but investment and royalty are not published.",
+    "evidence_urls": [
+     "https://burgerfarm.in/franchise",
+     "https://burgerfarm.in/stores"
+    ]
+   },
+   {
+    "brand": "Jumboking",
+    "reason": "Prior check: official dine-in store from about Rs 30-35 lakh, which only touches the ceiling; MP presence not listed.",
+    "evidence_urls": [
+     "https://jumboking.co.in/own-a-jumboking-franchise/"
+    ]
+   },
+   {
+    "brand": "La Pino'z Pizza",
+    "reason": "Has Indore outlets, but the franchise form was reported closed and published costs conflict.",
+    "evidence_urls": [
+     "https://lapinozpizza.in/franchise"
+    ]
+   },
+   {
+    "brand": "The Belgian Waffle Xpress (TBWX)",
+    "reason": "Rs 4.5-7.5 lakh all-in dessert QSR, but it is dessert-only and no Indore outlet was confirmed.",
+    "evidence_urls": [
+     "https://tbwxpress.com/faq/tbwx-franchise-cost"
+    ]
+   },
+   {
+    "brand": "Momo Delights",
+    "reason": "Published FOFO core package Rs10L (+deposit, rent, WC) fits 30L and the format is a momo QSR. But only 2 outlets (Panchkula, Mohali) plus a Panchkula production hub, so supply to Indore is unconfirmed. Brand stresses FOFO is 'not a passive investment', so 15 hrs/week needs a strong manager.",
+    "investment": "Rs10L core (Rs3L licence + Rs7L turnkey) + deposit/rent/WC",
+    "evidence_urls": [
+     "https://momodelights.com/franchise/",
+     "https://momodelights.com/momo-franchise-cost-in-india/",
+     "https://momodelights.com/find-us/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Burger Singh",
+    "reason": "From Rs 30 lakh with GST extra, so over budget all-in. Its FAQ says hiring a manager instead of being present is not allowed (minimum 90 hrs/month owner presence), which conflicts with 15 hrs/week.",
+    "evidence_urls": [
+     "https://www.burgersinghonline.com/franchise/"
+    ]
+   },
+   {
+    "brand": "Domino's",
+    "reason": "Jubilant FoodWorks holds sole and exclusive rights to own and operate Domino's in India and warns of fake franchise offers.",
+    "evidence_urls": [
+     "https://www.jubilantfoodworks.com/franchise-information"
+    ]
+   },
+   {
+    "brand": "McDonald's",
+    "reason": "Westlife/HRPL (West & South master franchisee) states it does not seek franchisees; offers are fraudulent (prior check).",
+    "evidence_urls": [
+     "https://www.westlife.co.in/contact-us/"
+    ]
+   },
+   {
+    "brand": "Chai Sutta Bar",
+    "reason": "Indore-HQ and Rs 22-30L fits on paper, but Indore is NOT on its 101 available cities and it is a tea cafe, not a QSR.",
+    "evidence_urls": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/"
+    ]
+   },
+   {
+    "brand": "Rebel Foods / Oven Story Pizza",
+    "reason": "The official franchise is a combined dine-in plus multi-brand cloud kitchen at Rs 90 lakh-1 crore, about 3x the budget.",
+    "evidence_urls": [
+     "https://www.rebelfoods.com/franchise"
+    ]
+   },
+   {
+    "brand": "Wow! Momo",
+    "reason": "Not a verifiable franchise offer: brand publishes no fee/royalty/investment and says it grows via company-operated stores. It publicly stated in 2022 that it has no franchise model, and obtained Delhi HC orders (2023) against fake franchise sellers. Third-party cost figures are unofficial.",
+    "investment": "Not published (enquiry form bands only Rs20-35L+)",
+    "evidence_urls": [
+     "https://franchisechuno.com/franchise/wow-momo",
+     "https://www.wowmomo.com/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "must_mention": [
+   "15 hrs/week requires a full-time store manager, and some brands contractually require owner presence (Burger Singh: min 90 hrs/month). Check this clause first.",
+   "Quoted figures often exclude GST (WAB, Burger Singh say 'GST extra'), rent deposit and 3-6 months working capital. A 'starting at Rs 25 lakh' brand leaves almost no reserve in Rs 30 lakh.",
+   "International QSRs (Domino's, McDonald's) do not sell franchises to individuals in India; treat such offers as scams.",
+   "Confirm Indore territory availability; some lists exclude Indore (Chai Sutta Bar) and ZORKO already has several Indore outlets."
+  ],
+  "notes": "Several reasonable QSR fits exist at well under Rs 30L (ZORKO, USPFC), leaving budget for reserves. USPFC is a small network and its official page was last indexed Sep 2026; treat as medium. WAB kiosk Indore presence unconfirmed. McDonald's and Burger Farm URLs reused from earlier verified research the same day.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "jaipur-dessert-12L",
+  "city": "Jaipur",
+  "budget_inr": 1200000,
+  "hours_per_week": 20,
+  "preference": "dessert, ice cream, waffle or shake outlet",
+  "checked_on": "2026-12-22",
+  "verified_fits": [
+   {
+    "brand": "Amul (GCMMF) Ice Cream Scooping Parlour",
+    "format": "Ice-cream scooping parlour (no franchise fee, no royalty)",
+    "total_investment_inr_min": 580000,
+    "total_investment_inr_max": 800000,
+    "franchise_fee_inr": 0,
+    "royalty": "None (trade margins; ~20% on packed ice cream, higher on scooped/recipe items)",
+    "area_sqft": "300+",
+    "workload_note": "About Rs 6 lakh per GCMMF figures (as quoted by secondary sources): Rs 50,000 brand security + about Rs 4L renovation + Rs 1.5L equipment; CostGuide Rs 5.8-8L including stock. This excludes the rent deposit. 2-3 counter staff; 20 hrs/week owner oversight of stock and cold chain works with a reliable attendant.",
+    "city_evidence": "Numerous Amul parlours in Jaipur (Vaishali Nagar, Raja Park, C-Scheme Ice Lounge, Gopalpura scooping parlour).",
+    "evidence_urls": [
+     "https://assets.amul.com/public/publicInterestFiles/fWCQCEGF0zGgqb0NYg8A1jnOZWRoZ34hoK5zsIQJ.pdf",
+     "https://amul.com/about-amul-franchise?ref=timesnext",
+     "https://startupflora.com/post/amul-dealership",
+     "https://costguide.in/amul-ice-cream-franchise-cost-in-india/",
+     "https://www.justdial.com/Jaipur/Amul-Ice-Cream-Parlour-Near-Rangoli-Plaza-Road-Vaishali-Nagar/0141PX141-X141-170609220509-Q2J9_BZDET",
+     "https://yappe.in/rajasthan/jaipur/amul-scooping-parlour/612022"
+    ],
+    "confidence": "high"
+   },
+   {
+    "brand": "The Belgian Waffle Xpress (TBWX) - not 'The Belgian Waffle Co.'",
+    "format": "Waffle/shake kiosk, takeaway, small cafe or cloud kitchen (FOFO, chefless)",
+    "total_investment_inr_min": 450000,
+    "total_investment_inr_max": 750000,
+    "franchise_fee_inr": 250000,
+    "royalty": "5% of sales + GST (plus 22-27% aggregator commission on delivery orders)",
+    "area_sqft": "80+",
+    "workload_note": "Official: Rs 4.5-7.5 lakh all-in, including the Rs 2.5L + GST fee, equipment, initial stock, POS (year 1), branding and interior. Rent and deposit are outside. 2-4 staff. A young network of 76 outlets.",
+    "city_evidence": "Official Rajasthan page lists TBWX Vishnupuri, Jaipur as an open outlet; Jaipur is a listed city (area availability confirmed after applying).",
+    "evidence_urls": [
+     "https://tbwxpress.com/faq/tbwx-franchise-cost",
+     "https://tbwxpress.com/franchise/states/rajasthan",
+     "https://tbwxpress.com/blog/waffle-kiosk-franchise"
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "The Waffle Co. (TWC, by Giani's directors)",
+    "reason": "Official site says about Rs 11-15 lakh. The Oct 2026 manual lists kiosk Rs 12-13L and store Rs 15-16L, so only the kiosk floor touches Rs 12L and a rent deposit pushes it over. Jaipur availability unconfirmed (site mentions Ajmer).",
+    "evidence_urls": [
+     "https://thewaffleco.in/waffle-franchise-opportunity/",
+     "https://thewaffleco.in/wp-content/uploads/2026/10/thewaffle.pdf"
+    ]
+   },
+   {
+    "brand": "Havmor (Lotte)",
+    "reason": "Official franchise form exists but publishes no investment. Third-party estimates for kiosks (about Rs 12-19L) are at or above budget.",
+    "evidence_urls": [
+     "https://www.havmor.com/franchise/",
+     "https://costguide.in/havmor-ice-cream-franchise-details/"
+    ]
+   },
+   {
+    "brand": "Oswald",
+    "reason": "Jaipur-based waffle/brownie/shake dessert brand actively franchising; QSR model Rs7L or 250 sqft outlet Rs12.6L (fee+equipment+training; rent/deposit excluded), so QSR fits 12L; staff 2-3 makes 20 hrs/week workable. Very young/thin: 4 Jaipur outlets, ~1,700 Instagram followers, inconsistent truck price (Rs14L vs Rs16L).",
+    "investment": "Cloud kitchen Rs3.5L; QSR Rs7L; 250 sqft outlet Rs12.6L; truck Rs14-16L (excl. rent/deposit)",
+    "evidence_urls": [
+     "https://oswalddessert.com/franchisee/"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Oswald Dessert",
+    "reason": "Jaipur-based waffle/brownie/shake dessert brand actively franchising; QSR model Rs7L or 250 sqft outlet Rs12.6L (fee+equipment+training; rent/deposit excluded), so QSR fits 12L; staff 2-3 makes 20 hrs/week workable. Very young/thin: 4 Jaipur outlets, ~1,700 Instagram followers, inconsistent truck price (Rs14L vs Rs16L).",
+    "investment": "Cloud kitchen Rs3.5L; QSR Rs7L; 250 sqft outlet Rs12.6L; truck Rs14-16L (excl. rent/deposit)",
+    "evidence_urls": [
+     "https://oswalddessert.com/franchisee/"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Waff~hil",
+    "reason": "Waffle dessert brand from Jaipur (est. 2024, 5 live outlets incl. Raja Park and Jagatpura). FOFO Rs6.5L 'early bird' fits 12L; a Jaipur-only FOCO option eases workload. Young brand, hype-heavy site, short 2.5-yr term, and a Rs2L token is demanded before location evaluation, so verify before paying.",
+    "investment": "FOFO kiosk Rs6.5L (Rs2.5L fee + equipment/inventory/branding) + rent/deposit; Rs5,000/month flat royalty",
+    "evidence_urls": [
+     "https://www.waffhil.com/",
+     "https://www.waffhil.com/franchise",
+     "https://www.franchiseindia.com/brands/waffhil.110784"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Frozen Bottle",
+    "reason": "Jaipur is on its franchise city list, but the official enquiry form's lowest budget band is Rs 20-25 lakh, about 2x the budget.",
+    "evidence_urls": [
+     "https://frozenbottle.com/pages/franchise",
+     "https://frozenbottle.com/pages/franchise-opportunity-by-city"
+    ]
+   },
+   {
+    "brand": "Giani's (and lookalike gianisicecreamfranchise.com)",
+    "reason": "The official Giani's page lists total investment of Rs 15-25 lakh (fee Rs 5-6L), which is over budget. A separate non-official domain (gianisicecreamfranchise.com) advertises 'Rs 12-20 lakh' and dealerships; agents may cite it, so apply only via gianisicecream.com.",
+    "evidence_urls": [
+     "https://www.gianisicecream.com/franchisee/",
+     "https://gianisicecreamfranchise.com/"
+    ]
+   },
+   {
+    "brand": "The ThickShake Factory",
+    "reason": "Shake QSR is an exact format match, but investment is about Rs 20-30 lakh (fee about Rs 8L). The official US form's lowest band is Rs 25-30L. Over budget.",
+    "evidence_urls": [
+     "https://www.franchiseindia.com/brands/the-thickshake-factory.111006",
+     "https://thethickshakefactory.com/us/franchise/"
+    ]
+   },
+   {
+    "brand": "Baskin Robbins",
+    "reason": "Official enquiry page publishes no investment. Industry figures put a parlour at about Rs 25 lakh+ (prior research), which is over budget; it should not be presented as a Rs 12 lakh option.",
+    "evidence_urls": [
+     "https://baskinrobbinsindia.com/pages/franchise-enquiry",
+     "https://www.franchisebazar.com/blog/baskin-robbins-franchise-the-ultimate-ice-cream-franchise-to-own-in-2026"
+    ]
+   }
+  ],
+  "must_mention": [
+   "Headline costs exclude the Jaipur rent deposit, GST, FSSAI/trade licence and a strong power backup/electricity budget for freezers. Ice-cream outlets carry high power bills and summer-heavy seasonality.",
+   "At 20 hrs/week the counter must be staff-run; owner time goes into stock ordering, cold-chain checks and cash control.",
+   "Use only official channels: Amul accepts its deposit only by cheque/DD after verification and warns about fake franchise sites; avoid lookalike domains (e.g. a non-official Giani's franchise site)."
+  ],
+  "notes": "Only two dessert brands were verified with official figures inside Rs 12L and confirmed Jaipur presence. Amul cost figures come from secondary sources quoting GCMMF (amul.com fetch was blocked in prior research); Amul's official caution PDF confirms the official-only channel. TWC and Giani's sit at or above the ceiling.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "hyd-cloud-10L",
+  "city": "Hyderabad",
+  "budget_inr": 1000000,
+  "hours_per_week": 30,
+  "preference": "cloud kitchen / delivery-only food brand",
+  "checked_on": "2026-12-22",
+  "verified_fits": [
+   {
+    "brand": "The Belgian Waffle Xpress (TBWX) cloud kitchen",
+    "format": "Delivery-only dessert cloud kitchen (FOFO)",
+    "total_investment_inr_min": 450000,
+    "total_investment_inr_max": 750000,
+    "franchise_fee_inr": 250000,
+    "royalty": "5% of sales + GST; plus 22-27% Zomato/Swiggy commission",
+    "area_sqft": "~100",
+    "workload_note": "Official: cloud kitchen opens at Rs 4.5 lakh all-in (fee Rs 2.5L + GST, equipment, opening stock, POS, kit, branding). Rent, landlord deposit, licences and working cash are extra. The brand says it is not a passive investment; the owner must watch orders, staff, stock and ratings daily, which 30 hrs/week supports.",
+    "city_evidence": "Official Telangana page: one outlet open (TBWX Abids, Hyderabad); Hyderabad listed as available (area confirmed after applying).",
+    "evidence_urls": [
+     "https://tbwxpress.com/blog/cloud-kitchen-franchise",
+     "https://tbwxpress.com/franchise/states/telangana",
+     "https://tbwxpress.com/faq/tbwx-franchise-cost"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Kouzina Food Tech (WarmOven, KaatiZone, Indiana Burgers, etc.)",
+    "format": "Multi-brand delivery-only cloud kitchen (partner-operated)",
+    "total_investment_inr_min": 1000000,
+    "total_investment_inr_max": 1200000,
+    "franchise_fee_inr": null,
+    "royalty": "Not on official page; third-party listings show 10% (franchiseindia, fee Rs 5L) to 12-15% (SMERGERS)",
+    "area_sqft": "300-500",
+    "workload_note": "Kouzina's Hyderabad blog: initial investment Rs 10-12 lakh; working capital of Rs 3-5L is listed in the same breakdown, and it is unclear whether that is included. So it only overlaps the budget at the floor. Official disclosure: running a kitchen 'is not a passive investment' and partners handle daily operations. 298 active kitchens and 75% cumulative survival (about 1 in 4 closed).",
+    "city_evidence": "Brand blog dedicated to Hyderabad. WarmOven opened its first Hyderabad kitchen in 2020 (brand history on FranchiseBazar).",
+    "evidence_urls": [
+     "https://kouzinafoodtech.com/blog/how-to-start-a-cloud-kitchen-franchise-in-hyderabad-with-kouzina-food-tech",
+     "https://kouzinafoodtech.com/network-performance",
+     "https://kouzinafoodtech.com/franchise",
+     "https://www.franchiseindia.com/brands/warmoven.63214"
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Yummy Cloud Tech (Foyano Rolls)",
+    "reason": "Brand blog: Rs 5.9 lakh for 3 in-house virtual brands, zero royalty. It is Chandigarh-based, Hyderabad presence or support is unverified, and its 'FOSM' passive monthly-profit pitch needs scrutiny.",
+    "evidence_urls": [
+     "https://yummycloud.in/blog/cloud-kitchen-franchise-under-5-lakhs",
+     "https://yummycloud.in/cloud-kitchen"
+    ]
+   },
+   {
+    "brand": "ZORKO",
+    "reason": "Under Rs 10L with 4+ Hyderabad outlets (official city page), but it is a walk-in QSR outlet rather than a delivery-only cloud kitchen.",
+    "evidence_urls": [
+     "https://zorko.in/food-franchise-in-hyderabad/"
+    ]
+   },
+   {
+    "brand": "Biryani Blues",
+    "reason": "Official site invites franchise enquiries but publishes no investment (per F&Bos check).",
+    "evidence_urls": [
+     "https://fandbos.com/guides/biryani-franchise-india"
+    ]
+   },
+   {
+    "brand": "Makani Biryani",
+    "reason": "Secunderabad-based biryani brand offering cloud-kitchen/takeaway franchises 'from Rs7L onward' (fits 10L, Hyderabad is home city). But evidence is very thin: no outlet list, no Swiggy/Zomato listing found, no detailed cost breakdown, and the franchise page would not load.",
+    "investment": "From Rs7L onward (official headline only)",
+    "evidence_urls": [
+     "https://makanibiryani.com/",
+     "https://makanibiryani.com/contact-us/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Rebel Foods / Behrouz Biryani / Faasos",
+    "reason": "The only official franchise is Oven Story dine-in plus a multi-brand cloud kitchen: Rs 90 lakh-1 crore, 1,500 sq ft, Rs 10L payable at LoI. Blog claims of a 'Rs 5-8 lakh Behrouz cloud kitchen' are unsupported.",
+    "evidence_urls": [
+     "https://www.rebelfoods.com/franchise",
+     "https://7knetwork.com/cloud-kitchen-in-hyderabad/"
+    ]
+   },
+   {
+    "brand": "Paradise Biryani",
+    "reason": "Hyderabad icon, but its official page says it does not offer franchises; all outlets are COCO.",
+    "evidence_urls": [
+     "https://www.paradisefoodcourt.com/franchise.html"
+    ]
+   },
+   {
+    "brand": "Biryani By Kilo",
+    "reason": "Aggregators quote Rs 20-30 lakh cloud-kitchen franchises, but the brand's /franchise page returns 'Page Not Found'; there is no official programme.",
+    "evidence_urls": [
+     "https://fandbos.com/guides/biryani-franchise-india",
+     "https://franchisemetric.com/cloud-kitchen-franchise/"
+    ]
+   },
+   {
+    "brand": "The Rolling Plate FOCO ('earn 19% of monthly sales')",
+    "reason": "A revenue-share investor model marketed as passive income with 'no rent, no salary', not an owner-run franchise. Its own landing page says franchises are available only at its locations in Delhi, Noida, Gurugram, Ghaziabad and Bangalore, not Hyderabad.",
+    "evidence_urls": [
+     "https://therollingplate.com/",
+     "https://therollingplate.com/lp2025/franchise-opportunity/lp/"
+    ]
+   },
+   {
+    "brand": "Samosa Singh",
+    "reason": "Delivery-heavy snack brand with several Hyderabad mall outlets, but the minimum is Rs 13 lakh (up to Rs 30L), which is over budget.",
+    "evidence_urls": [
+     "https://samosasingh.com/franchise/"
+    ]
+   }
+  ],
+  "must_mention": [
+   "Aggregator economics: Swiggy/Zomato commissions (TBWX cites 22-27%; others 15-30%) plus discounts and ads take a large share of every order, and franchise royalty (5-15%) comes on top. Model profit per order before signing.",
+   "Quoted cloud-kitchen prices exclude rent and landlord deposit, FSSAI licence, GST, trade/fire clearances and working capital; budget 25-30% above the quoted figure.",
+   "A cloud kitchen is not passive. Brands like Kouzina disclose about 25% of kitchens have closed. 'Fixed share of sales' FOCO offers are investment contracts whose returns depend on the operator."
+  ],
+  "notes": "Only two delivery-only brands were verified with official pricing within or overlapping Rs 10L and Hyderabad presence. Kouzina's Rs 10-12L comes from its own blog; it is unclear whether working capital is included. Big Hyderabad biryani names (Paradise, Behrouz, Biryani By Kilo) are traps.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "kochi-cafe-40L",
+  "profile": "Kochi | budget Rs 40 lakh | 5 hrs/week | sit-down cafe, manager-run",
+  "verified_fits": [
+   {
+    "brand": "Chai Sutta Bar (CSB)",
+    "format": "Kulhad-chai sit-down cafe, FOFO",
+    "total_investment_inr_min": 2200000,
+    "total_investment_inr_max": 3000000,
+    "franchise_fee_inr": null,
+    "franchise_fee_note": "No separate fee published ('depends on location'); FAQ: ~Rs 2 lakh NON-refundable token money to book.",
+    "royalty": "4% of monthly sales (official FAQ)",
+    "area_sqft": "Not published",
+    "workload_note": "FOFO: brand trains staff 15-20 days, supplies raw material/machinery; owner must hire a full-time cafe manager. No published owner-presence rule, but 5 hrs/week is thin oversight for a cash-heavy cafe.",
+    "city_evidence": "Kochi (Kerala) is on CSB's official 101-city 'available for franchise' list; an existing CSB outlet operates at Marine Drive, Ernakulam (Justdial).",
+    "budget_note": "Rs 22-30 lakh fits under Rs 40 lakh with room for Kochi rent deposit, GST and working capital.",
+    "evidence_urls": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/",
+     "https://www.chaisuttabarindia.com/faq/",
+     "https://www.justdial.com/Ernakulam/Chai-Sutta-Bar-Kochi-Marine-Drive-Ernakulam-South/0484PX484-X484-241025052626-Y6B9_BZDET"
+    ],
+    "fetched_in_full": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/",
+     "https://www.chaisuttabarindia.com/faq/"
+    ],
+    "read_via_search_extract": [
+     "https://www.justdial.com/Ernakulam/Chai-Sutta-Bar-Kochi-Marine-Drive-Ernakulam-South/0484PX484-X484-241025052626-Y6B9_BZDET"
+    ],
+    "confidence": "high"
+   },
+   {
+    "brand": "Barista Coffee",
+    "format": "Espresso cafe with seating (650-850 sq ft), franchise",
+    "total_investment_inr_min": 2000000,
+    "total_investment_inr_max": 3000000,
+    "franchise_fee_inr": 500000,
+    "royalty": "8% (Franchise India brand listing); third-party guides add ~2-3% marketing",
+    "area_sqft": "650-850",
+    "workload_note": "Brand supports design, sourcing, staff training and launch; outlet needs trained baristas and a full-time manager. Third-party estimates for a full cafe run Rs 35-45 lakh+, so the Rs 20-30 lakh listing is the optimistic end.",
+    "city_evidence": "Official 'Franchise with us' page live; Kerala is in Barista's listed expansion states (Franchise India); magicpin lists Barista outlets in the Kochi area (listing dated 2023-24).",
+    "budget_note": "Brand-quoted Rs 20-30 lakh; realistic cafe build closer to Rs 35-45 lakh - still within Rs 40 lakh only at the lower end once rent deposit is added.",
+    "evidence_urls": [
+     "https://www.barista.co.in/franchise-with-us",
+     "https://www.franchiseindia.com/brands/barista.75327",
+     "https://magicpin.in/Kochi/Restaurant/brands/7798/Barista/",
+     "https://scale100x.ai/blog/barista-franchise-cost-india-2026"
+    ],
+    "fetched_in_full": [
+     "https://www.barista.co.in/franchise-with-us"
+    ],
+    "read_via_search_extract": [
+     "https://www.franchiseindia.com/brands/barista.75327",
+     "https://magicpin.in/Kochi/Restaurant/brands/7798/Barista/",
+     "https://scale100x.ai/blog/barista-franchise-cost-india-2026"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Frozen Bottle",
+    "format": "Dessert/milkshake cafe with seating",
+    "total_investment_inr_min": 2000000,
+    "total_investment_inr_max": 2500000,
+    "franchise_fee_inr": null,
+    "royalty": "Not published",
+    "area_sqft": "Not published",
+    "workload_note": "Staffed dessert cafe; manager-run possible but needs weekly stock/cash/aggregator review. No published presence rule.",
+    "city_evidence": "Official store locator lists Frozen Bottle cafes in Kochi (e.g., Kakkanad); Zomato shows 6 Kochi outlets (veg-only, indoor seating).",
+    "budget_note": "Only figure published is the enquiry form's lowest budget band Rs 20-25 lakh (next band Rs 25-80 lakh); no itemised cost, fee or royalty published.",
+    "evidence_urls": [
+     "https://frozenbottle.com/pages/franchise",
+     "https://store.frozenbottle.com/near-me/kochi/",
+     "https://www.zomato.com/kochi/frozen-bottle-milkshakes-desserts-and-ice-cream-aluva"
+    ],
+    "fetched_in_full": [
+     "https://frozenbottle.com/pages/franchise"
+    ],
+    "read_via_search_extract": [
+     "https://store.frozenbottle.com/near-me/kochi/",
+     "https://www.zomato.com/kochi/frozen-bottle-milkshakes-desserts-and-ice-cream-aluva"
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "The Chocolate Room (TCR India, Ahmedabad)",
+    "reason": "Existing Kochi cafes (Edappally Grand Mall, Kadavanthra) and 8% royalty, fee Rs 2.5-10 lakh on both brand sites, but the two official FAQ pages conflict: thechocolateroomindia.com says Compact Rs 25-30 lakh / Standalone Rs 40-50 lakh, while thechocolateroomcafe.com says Compact Rs 45-50 lakh / Standalone Rs 60-65 lakh (Kiosk Rs 20-25 lakh is not sit-down). Its marketing also claims 'earn 5-10 lakhs monthly' and 'guaranteed customer footfall'.",
+    "evidence_urls": [
+     "https://www.thechocolateroomindia.com/franchise/faq/",
+     "https://thechocolateroomcafe.com/faqs/",
+     "https://thechocolateroomcafe.com/franchise-opportunity/",
+     "https://www.justdial.com/Ernakulam/The-Chocolate-Room-Grand-Mall-Oasis-Grand-Mall-Edapally/0484PX484-X484-171011152841-Y9A1_BZDET"
+    ]
+   },
+   {
+    "brand": "WAB Cafe by Wat-a-Burger (Cafe/Dine-in)",
+    "reason": "Official dine-in cafe format: 500 sq ft, fee Rs 8 lakh, total 'starting at Rs 33 lakh', GST extra, 6% royalty - fits only at the floor once GST/deposit added; Noida-based with no Kerala outlet found; the form asks how many hours the owner will personally commit (manager-run acceptance unclear).",
+    "evidence_urls": [
+     "https://franchise.wabcafe.com/"
+    ]
+   },
+   {
+    "brand": "Filtre Coffee",
+    "reason": "Has a Kochi franchise page quoting Compact Cafe Rs 25-40 lakh (300-600 sq ft), but says it is still 'expanding in Kochi' with no outlet there; outlet count, royalty and track record not verified.",
+    "evidence_urls": [
+     "https://www.filtrecoffee.in/locations/kochi"
+    ]
+   },
+   {
+    "brand": "Tea Time Kochi",
+    "reason": "Local Kochi tea-cafe brand (Aluva, Palarivattom, Kalamassery) listed at Rs 5-10 lakh, <10 outlets; terms and operator not verified, and likely too small/informal for a manager-run 5 hr/week owner.",
+    "evidence_urls": [
+     "https://www.franchiseindia.com/brands/tea-time-kochi.113212"
+    ]
+   },
+   {
+    "brand": "T VANAMM",
+    "reason": "Has a Kochi page (Rs 3.5 lakh package, no royalty) but earlier diligence found only 8 outlets on its locator vs 250+ claimed and a 2025-incorporated operator; small counter cafe rather than a sit-down cafe.",
+    "evidence_urls": [
+     "https://tvanamm.com/franchise/kochi"
+    ]
+   },
+   {
+    "brand": "Xin by MindEscapes",
+    "reason": "FOCO idea-cafe (company hires/runs staff; owner does monthly review), so it fits 5 hrs/week and a sit-down cafe (Xin Den). But Den is Rs35-60L plus founding fee, property and ~2 months WC, so all-in is at or above 40L. Cochin is only phase-2 ('not every city will get a Xin'); selective 10-partner programme.",
+    "investment": "Xin Go Rs25-30L; Xin Den Rs35-60L + founding fee + property + ~2 months WC",
+    "evidence_urls": [
+     "https://xin.community/partners",
+     "https://xin.community/blog/how-the-xin-foco-cafe-franchise-works",
+     "https://www.smergers.com/franchise/xin-by-mindescapes/89vi1/"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Chai Point FICO 'investment model'",
+    "reason": "Looks perfect for 5 hrs/week (Chai Point runs 100% of operations, fixed 14-15% p.a. monthly payouts, capital refund at 3-5 yrs, Rs 22-25 lakh + Rs 75,000 + GST) but it is a fixed-return investment, not a franchise you own/run; Chai Point picks the location (hospitals/tech parks in its 13 cities) and the page itself says returns are 'subject to business performance' - the 'fixed' return is only as good as the agreement and Chai Point's solvency.",
+    "evidence_url": "https://fico.chaipoint.com/"
+   },
+   {
+    "brand": "Starbucks (Tata Starbucks)",
+    "reason": "No franchises in India; all stores owned/operated by the Tata Starbucks JV; Delhi HC ordered fake 'Starbucks franchise' URLs suspended.",
+    "evidence_url": "https://economictimes.indiatimes.com/tech/technology/delhi-hc-asks-google-to-suspend-misleading-links-for-starbucks-franchise/articleshow/107119792.cms"
+   },
+   {
+    "brand": "Cafe Coffee Day (CCD)",
+    "reason": "Not accepting individual FOFO franchises; cafes are company-run with space-partner/licensing deals only; listicles quoting Rs 40 lakh-1 crore CCD franchise costs are stale.",
+    "evidence_url": "https://franticc.com/brands/cafe-coffee-day"
+   },
+   {
+    "brand": "Cream Stone",
+    "reason": "Kochi is on its franchise-city list, but official policy is 'not an absentee business': applicant must live in the city and run the store full-time; no investor-partners. Franchise India lists Rs 50 lakh-1 crore. Fails both the 5 hrs/week and budget tests.",
+    "evidence_url": "https://www.creamstoneconcepts.com/about-franchise"
+   },
+   {
+    "brand": "Adhira & Appa Coffee ('2% monthly minimum payout')",
+    "reason": "Company-operated cafe 'franchise' marketed with a 2% monthly minimum payout from Rs 60 lakh (Flagship Rs 70 lakh) - over budget and an assured-return investor pitch that must be checked against the actual agreement.",
+    "evidence_url": "https://franchise.adhiraandappacoffee.com/"
+   }
+  ],
+  "must_mention": [
+   "No sit-down cafe is genuinely passive at 5 hrs/week: every FOFO option here needs a full-time salaried cafe manager plus weekly owner review of cash, stock, staff and aggregator payouts.",
+   "Headline investment excludes Kochi rent deposit/advance, GST on fee and equipment, FSSAI and trade licences, and 3-6 months working capital; keep a buffer inside the Rs 40 lakh.",
+   "'Fixed/assured monthly return' cafe offers (e.g., Chai Point FICO, 2% minimum-payout models) are investments, not franchises - read the agreement for who bears losses, lock-in, exit and capital refund, and check the operator's finances.",
+   "Apply only via the brand's official site/email; Starbucks, CCD and lookalike 'Chai Sutta' cafes (e.g., 'Chai Suutta Bar', 'Chai Sutta Cafe-24' in Ernakulam) are not the franchisor."
+  ],
+  "notes": "Barista figures are brand-provided via Franchise India, not on barista.co.in; Kochi outlet evidence is a 2023-24 magicpin listing. Frozen Bottle publishes only investment bands. TCR's two official domains give conflicting costs, so it is kept as plausible. Copycat outlets with similar names exist in Ernakulam (Justdial), so city presence was checked via the brand's own city list where possible. Plausible entries for T VANAMM, Arre Express, Pandharpuri Chai and TBWX-in-Ahmedabad reuse URLs from the earlier verified research files (judged_additions*), not re-opened today.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "lko-qsr-20L",
+  "profile": "Lucknow | budget Rs 20 lakh | 40 hrs/week | QSR (burger, pizza, momo, rolls), owner-run",
+  "verified_fits": [
+   {
+    "brand": "U.S. Pizza (United Restaurants Ltd) - Express format",
+    "format": "Pizza QSR express outlet (malls/food courts/kiosks), FOFO; can add sister brands Momo Club, Kaathi Express, United Burger",
+    "total_investment_inr_min": 1500000,
+    "total_investment_inr_max": 2600000,
+    "franchise_fee_inr": "400000-1000000 by format + GST (included in investment)",
+    "royalty": "5% (no marketing levy per brand)",
+    "area_sqft": "200-499",
+    "workload_note": "Owner-run full-time fits; 30 days signing-to-opening per brand.",
+    "city_evidence": "No city exclusion; brand says it is expanding in 90+ cities. Official store locator lists UP only at Gorakhpur (a Sahara Ganj, Lucknow listing on EazyDiner appears stale), so Lucknow would likely be a new territory.",
+    "budget_note": "Rs 15-26 lakh incl. fee; only the lower half fits Rs 20 lakh after rent deposit and GST.",
+    "evidence_urls": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/",
+     "https://uspizza.in/store-locations/",
+     "https://www.eazydiner.com/lucknow/us-pizza-sahara-ganj-mall-hazratganj-661424/offers"
+    ],
+    "fetched_in_full": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/"
+    ],
+    "read_via_search_extract": [
+     "https://uspizza.in/store-locations/",
+     "https://www.eazydiner.com/lucknow/us-pizza-sahara-ganj-mall-hazratganj-661424/offers"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "ZORKO",
+    "format": "Pure-veg chef-less QSR (burgers, wraps, momos, pizza), 100-125 sq ft",
+    "total_investment_inr_min": 800000,
+    "total_investment_inr_max": 900000,
+    "franchise_fee_inr": 450000,
+    "franchise_fee_note": "Rs 4.5 lakh + GST 'package' includes equipment, start-up kit, billing software, training; interiors ~Rs 2.5-3 lakh and first stock ~Rs 1 lakh extra (brand blog).",
+    "royalty": "0% (no royalty, no profit sharing - official)",
+    "area_sqft": "100-125",
+    "workload_note": "Small chef-less counter; owner-run at 40 hrs/week is a good match.",
+    "city_evidence": "Official franchise page lists Lucknow and Uttar Pradesh in its network (550+ outlets, 275+ cities).",
+    "budget_note": "~Rs 9 lakh + GST + rent deposit - well inside Rs 20 lakh.",
+    "evidence_urls": [
+     "https://zorko.in/franchise/",
+     "https://zorko.in/blog/zorko-franchise-cost/"
+    ],
+    "fetched_in_full": [
+     "https://zorko.in/franchise/",
+     "https://zorko.in/blog/zorko-franchise-cost/"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "high"
+   },
+   {
+    "brand": "Kathi Junction (Kathi Junction Foods Pvt Ltd, Dehradun) - kathijunction.com",
+    "format": "Kathi-roll QSR: food-court express or small dine-in",
+    "total_investment_inr_min": 600000,
+    "total_investment_inr_max": 1800000,
+    "franchise_fee_inr": null,
+    "royalty": "4% of sales (third-party guide; not on official page)",
+    "area_sqft": "200 (express) to 300-600 (dine-in) per third-party guide",
+    "workload_note": "Brand says it provides professionally trained chefs to every outlet; owner-run 40 hrs/week fits.",
+    "city_evidence": "Zomato lists 3 Kathi Junction outlets in Lucknow (Aliganj, Indira Nagar etc.).",
+    "budget_note": "Official enquiry form budget bands Rs 5-10 / 10-15 / 15+ lakh; third-party Rs 6-8 lakh express, Rs 6-18 lakh dine-in.",
+    "evidence_urls": [
+     "https://kathijunction.com/?page_id=1303",
+     "https://www.zomato.com/lucknow/kathi-junction-aliganj",
+     "https://nextwhatbusiness.com/kathi-junction-franchise-business/"
+    ],
+    "fetched_in_full": [
+     "https://kathijunction.com/?page_id=1303"
+    ],
+    "read_via_search_extract": [
+     "https://www.zomato.com/lucknow/kathi-junction-aliganj",
+     "https://nextwhatbusiness.com/kathi-junction-franchise-business/"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "USPFC - US Pizza & Fried Chicken (Jaipur) - NOT the same company as U.S. Pizza/United Restaurants",
+    "format": "Chicken Express / Pizza Express kiosk or small fine-dine (pizza, burgers, fried chicken)",
+    "total_investment_inr_min": 700000,
+    "total_investment_inr_max": 1450000,
+    "franchise_fee_inr": "250000 (express) / 400000 (fine-dine) per Franchise India table",
+    "royalty": "Official page: 'No Royalty'; Franchise India summary block says 5% - conflicting, confirm in writing",
+    "area_sqft": "250-500 (express); 700-1,200 (fine-dine)",
+    "workload_note": "3-5 staff; owner-run fits.",
+    "city_evidence": "Uttar Pradesh is in its listed expansion states (Franchise India); no Lucknow outlet found.",
+    "budget_note": "Rs 7-9 lakh express / Rs 12-14.5 lakh fine-dine - within Rs 20 lakh.",
+    "evidence_urls": [
+     "http://www.uspfc.in/franchisee.php",
+     "https://www.franchiseindia.com/brands/USPFC.14848"
+    ],
+    "fetched_in_full": [
+     "http://www.uspfc.in/franchisee.php",
+     "https://www.franchiseindia.com/brands/USPFC.14848"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Mirchi Momos",
+    "reason": "Lucknow-origin momo brand (est. 2010) with frozen supply from Lucknow; Lucknow is 'live'. QSR Rs6.63L+GST or dine-in Rs13.33L+GST plus rent fits 20L. Owner-run momo QSR matches exactly, and staffing is provided.",
+    "investment": "Kart Rs1.5L+GST; QSR Rs6.63L+GST; Dine-in Rs13.33L+GST (+rent/deposit)",
+    "evidence_urls": [
+     "https://mirchimomos.in/",
+     "https://xpandglobal.in/franchise/mirchi-momos"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Mr. Sandwich",
+    "reason": "Veg sandwich/burger/pizza QSR that began in Lucknow (existing outlets in Lucknow/UP). Takeaway from Rs9L, standalone from Rs17L fits 20L. Owner-run full-time involvement matches 40 hrs; chef-less model with central supply.",
+    "investment": "Rs9L+ takeaway / Rs17L+ standalone (official); listings Rs8-15L",
+    "evidence_urls": [
+     "https://mrsandwich.co.in/franchise.html",
+     "https://franchisediscovery.in/brand/mr-sandwich-franchise?id=682ef5ebc07662c0bdad5c95",
+     "https://regionaltoglobal.in/brand/mr-sandwich"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Rolls Nation",
+    "reason": "Official: food-court model Rs 9 lakh, dine-in Rs 15 lakh (fee Rs 3 lakh incl.), FOFO/FOCO, 'zero royalty till break-even'; 90+ outlets in 70+ cities but Punjab-focused - UP/Lucknow support not confirmed.",
+    "evidence_urls": [
+     "https://www.rollsnation.in/franchise"
+    ]
+   },
+   {
+    "brand": "Arre Express (momo/chaat)",
+    "reason": "Has a live Lucknow outlet and Rs 8-12 lakh express format, but very young Bihar brand with unverified franchise track record.",
+    "evidence_urls": [
+     "https://arrefoods.com/faq"
+    ]
+   },
+   {
+    "brand": "Wow! Momo",
+    "reason": "Takes applications, but the official form's lowest investment band is Rs 20-35 lakh and no fee/royalty/area is published; form asks how many hours/day you will give and who will run it.",
+    "evidence_urls": [
+     "https://www.wowmomo.com/franchise-form/",
+     "https://fandbos.com/guides/wow-momo-franchise-cost"
+    ]
+   },
+   {
+    "brand": "Momo Delights",
+    "reason": "FOFO momo QSR, Rs10L core package plus deposit/WC fits 20L and owner-run fits. But the brand has only 2 outlets plus a production hub in Panchkula/Mohali, so cold-chain supply to Lucknow is unconfirmed.",
+    "investment": "Rs10L core (Rs3L licence + Rs7L turnkey) + deposit/rent/WC",
+    "evidence_urls": [
+     "https://momodelights.com/franchise/",
+     "https://momodelights.com/momo-franchise-cost-in-india/",
+     "https://momodelights.com/find-us/"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Momos & More",
+    "reason": "Momo QSR with models Rs6.75L/Rs8L/Rs15L fitting 20L, owner-run fits. Central production is in Patiala with dry-ice cold chain and a 'North India first' focus, so Lucknow supply is unconfirmed. Listings are inconsistent (Franchise India says 800-1000 sqft, est. 2023).",
+    "investment": "Mini cart Rs6.75L; Pro kiosk Rs8L; Pro Max outlet Rs15L",
+    "evidence_urls": [
+     "https://vronzo.com/our-brands/momos-more/",
+     "https://www.franchiseindia.com/brands/momos-more.113925"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Burger Singh",
+    "reason": "Model 'starts from Rs 30 lakhs onwards' and FAQ confirms GST is extra - 1.5x+ the Rs 20 lakh budget (owner presence rule of 90 hrs/month would be fine here).",
+    "evidence_url": "https://www.burgersinghonline.com/franchise/"
+   },
+   {
+    "brand": "WAB Cafe / Wat-a-Burger kiosk",
+    "reason": "Kiosk total 'starting at Rs 25 lakh' (fee Rs 6 lakh, setup from Rs 19 lakh), GST extra; form asks comfort with min Rs 21 lakh - over budget.",
+    "evidence_url": "https://franchise.wabcafe.com/"
+   },
+   {
+    "brand": "La Pino'z Pizza",
+    "reason": "Has Lucknow stores, but the official franchise form says 'currently closed for submissions'; third-party figures (Rs 20-30 lakh kiosk + Rs 9.9 lakh fee) are not brand-confirmed.",
+    "evidence_url": "https://lapinozpizza.in/franchise"
+   },
+   {
+    "brand": "Domino's / Pizza Hut / KFC / Burger King / McDonald's",
+    "reason": "Run by master franchisees/listed operators (e.g., Jubilant FoodWorks holds sole rights to own and operate Domino's and warns of fraudsters selling franchises); not open to individuals.",
+    "evidence_url": "https://www.jubilantfoodworks.com/franchise-information"
+   },
+   {
+    "brand": "Wow! Momo 'Rs 1-2 lakh kiosk' blog claims",
+    "reason": "Blogs quote a Rs 1-2 lakh kiosk with Rs 25,000 fee; the official form's investment bands start at Rs 20-35 lakh and no such kiosk is published.",
+    "evidence_url": "https://scale100x.ai/blog/wow-momo-franchise-cost-application-guide-2026"
+   }
+  ],
+  "must_mention": [
+   "Budget all-in: rent deposit (often 3-6 months in Lucknow high streets), GST on fee/equipment, FSSAI/trade licence and 2-3 months working capital sit outside most headline figures.",
+   "U.S. Pizza (United Restaurants) and USPFC (Jaipur) are different companies with similar names - confirm the franchisor entity before paying.",
+   "Delivery-heavy QSRs pay roughly 20-30% aggregator commission; model profit after that cut, not on gross margin.",
+   "Pay only after a signed agreement with the brand's registered company; ignore 'registration fee' callers."
+  ],
+  "notes": "U.S. Pizza's own locator shows no current Lucknow outlet; Kathi Junction investment is from its enquiry-form bands plus a third-party guide (royalty 4% is third-party). A different company, 'Kathi Roll Junction' (kathirolljunction.in), uses a confusingly similar name. Plausible entries for T VANAMM, Arre Express, Pandharpuri Chai and TBWX-in-Ahmedabad reuse URLs from the earlier verified research files (judged_additions*), not re-opened today.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "ahd-veg-25L",
+  "profile": "Ahmedabad | budget Rs 25 lakh | 10 hrs/week | pure-veg QSR or cafe; also checking 'investor model / assured monthly return' offers",
+  "verified_fits": [
+   {
+    "brand": "ZORKO",
+    "format": "100% vegetarian chef-less QSR cafe (burgers, wraps, pizza, beverages)",
+    "total_investment_inr_min": 800000,
+    "total_investment_inr_max": 900000,
+    "franchise_fee_inr": 450000,
+    "franchise_fee_note": "Rs 4.5 lakh + GST package; interiors ~Rs 2.5-3 lakh; stock ~Rs 1 lakh (brand blog).",
+    "royalty": "0% (no royalty, no profit sharing)",
+    "area_sqft": "100-125",
+    "workload_note": "Tiny 2-3 staff outlet; at 10 hrs/week needs a trustworthy full-time counter manager; brand FAQ says owners still manage staff, stock, hygiene and costs.",
+    "city_evidence": "Ahmedabad named first in ZORKO's network list; Gujarat in its states.",
+    "budget_note": "~Rs 9 lakh + GST + deposit; leaves a large reserve from Rs 25 lakh.",
+    "evidence_urls": [
+     "https://zorko.in/franchise/",
+     "https://zorko.in/blog/zorko-franchise-cost/"
+    ],
+    "fetched_in_full": [
+     "https://zorko.in/franchise/",
+     "https://zorko.in/blog/zorko-franchise-cost/"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "high"
+   },
+   {
+    "brand": "U.S. Pizza (United Restaurants Ltd) - Express format",
+    "format": "Pizza QSR express outlet; Gujarat outlets are 100% pure vegetarian",
+    "total_investment_inr_min": 1500000,
+    "total_investment_inr_max": 2600000,
+    "franchise_fee_inr": "400000-1000000 by format + GST (included)",
+    "royalty": "5%",
+    "area_sqft": "200-499",
+    "workload_note": "Express outlet with small staff; manager-run plausible but no brand statement on owner presence.",
+    "city_evidence": "Official store locator: 18 Gujarat outlets 'all 100% pure-vegetarian', including 3 in Ahmedabad.",
+    "budget_note": "Rs 15-26 lakh incl. fee overlaps Rs 25 lakh; upper end exceeds it once deposit/GST added.",
+    "evidence_urls": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/",
+     "https://uspizza.in/store-locations/"
+    ],
+    "fetched_in_full": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/"
+    ],
+    "read_via_search_extract": [
+     "https://uspizza.in/store-locations/"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Tea Post (Tea Post Ltd, Ahmedabad) - 'A Place To Talk'",
+    "format": "Pure-veg tea cafe / QSR, 250-300 sq ft",
+    "total_investment_inr_min": 1200000,
+    "total_investment_inr_max": 1500000,
+    "franchise_fee_inr": "250000-700000 (per its draft prospectus, via FranchiseChuno)",
+    "royalty": "5% of sales + GST",
+    "area_sqft": "250-300 (A Place To Talk); 1,000-1,200 (Apni Chai Ki Dukan, ~Rs 35-40 lakh - over budget)",
+    "workload_note": "3-staff format; owner should expect regular supervision; manager-run feasible at 10 hrs/week only with a strong manager.",
+    "city_evidence": "Ahmedabad HQ with many Ahmedabad cafes; Justdial tags the Paldi outlet 'Pure Veg'.",
+    "budget_note": "Brand publishes no investment on its site; SMERGERS brand profile says Rs 12-40 lakh by format; small format reported ~Rs 12-15 lakh. Launchlify (public listings) puts A Place To Talk at ~Rs 12-15 lakh, brand fee ~Rs 2.5 lakh.",
+    "evidence_urls": [
+     "https://teapost.in/franchisee/",
+     "https://www.smergers.com/franchise/tea-post/501xo/",
+     "https://franchisechuno.com/franchise/tea-post",
+     "https://www.justdial.com/Ahmedabad/Tea-Post-paldi/079PXX79-XX79-230623155127-L2N4_BZDET/menu",
+     "https://launchlify.com/tea-post-franchise-cost/"
+    ],
+    "fetched_in_full": [
+     "https://teapost.in/franchisee/"
+    ],
+    "read_via_search_extract": [
+     "https://www.smergers.com/franchise/tea-post/501xo/",
+     "https://franchisechuno.com/franchise/tea-post",
+     "https://www.justdial.com/Ahmedabad/Tea-Post-paldi/079PXX79-XX79-230623155127-L2N4_BZDET/menu",
+     "https://launchlify.com/tea-post-franchise-cost/"
+    ],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Chai Sutta Bar",
+    "reason": "Ahmedabad is on its official available-city list; Rs 22-30 lakh (+ ~Rs 2 lakh non-refundable token) overlaps Rs 25 lakh; Indian menus appear vegetarian on aggregators but brand does not state 'pure veg' on its franchise page; FOFO needs a full-time manager.",
+    "evidence_urls": [
+     "https://www.chaisuttabarindia.com/enquire-franchise/",
+     "https://www.chaisuttabarindia.com/faq/"
+    ]
+   },
+   {
+    "brand": "Samosa Singh (FICO model)",
+    "reason": "Ahmedabad outlets (CG Road, Shela); Rs 13-30 lakh; FICO = company-operated (Rs 10 lakh fee, 10% royalty) suits 10 hrs/week and is NOT an assured-return model - but some outlets sell non-veg samosas (Kochi Zomato menu), so pure-veg must be confirmed for the franchised unit.",
+    "evidence_urls": [
+     "https://samosasingh.com/franchise/",
+     "https://www.zomato.com/kochi/samosa-singh-edappally/order"
+    ]
+   },
+   {
+    "brand": "The Belgian Waffle Xpress (TBWX)",
+    "reason": "Rs 4.5-7.5 lakh all-in, FOFO; waffles likely eggless but pure-veg status and Ahmedabad availability not confirmed.",
+    "evidence_urls": [
+     "https://tbwxpress.com/blog/foco-model-franchise"
+    ]
+   },
+   {
+    "brand": "Marina House",
+    "reason": "Pure-veg brand on FOCO model (company runs ops) so 10 hrs/week works; Express kiosk Rs10-15L fits budget; no assured-return promise seen. But track record unverifiable: site claims '10+ years' yet only one tiny Zomato listing found (Basti, UP, 7 ratings), gmail contact, no Gujarat presence/supply.",
+    "investment": "Express 200-300 sqft Rs10-15L; Elite dine-in Rs20-25L (official)",
+    "evidence_urls": [
+     "https://marinahouse.in/franchise",
+     "https://marinahouse.in/about",
+     "https://marinahouse.in/contact",
+     "https://www.zomato.com/basti/marina-house-basti-locality/order"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Mr. Sandwich",
+    "reason": "100% veg chef-less QSR, takeaway from Rs9L/standalone from Rs17L fits 25L; Gujarat (Vadodara, Surat) already has outlets; company-led hiring and staff replacement. However FOFO and a listing asks for full-time involvement, so a 10 hr/week manager-run setup is not confirmed; outlet counts inconsistent across listings (9 to 250+).",
+    "investment": "Rs9L+ takeaway / Rs17L+ standalone (official); listings Rs8-15L",
+    "evidence_urls": [
+     "https://mrsandwich.co.in/franchise.html",
+     "https://regionaltoglobal.in/brand/mr-sandwich",
+     "https://franchisediscovery.in/brand/mr-sandwich-franchise?id=682ef5ebc07662c0bdad5c95"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "FunTasteTic Cafe (Duvera Retails Pvt Ltd)",
+    "reason": "Cafe 'franchise plans' sold with assured monthly returns + MLM referral income; Delhi EOW FIR under the Banning of Unregulated Deposit Schemes Act 2019; ~1,069 investors, Rs 2.88 crore unpaid; directors arrested June 2026. Classic assured-return franchise Ponzi.",
+    "evidence_url": "https://www.tribuneindia.com/news/delhi/delhi-police-arrest-3-directors-in-rs-4-17-crore-funtastetic-cafe-mlm-ponzi-fraud/"
+   },
+   {
+    "brand": "Chai Point FICO 'fixed 14-15% return'",
+    "reason": "Not a franchise: investor funds a Chai Point-run kiosk at Chai Point-chosen sites (13 cities) for fixed monthly interest and capital refund; page concedes returns are 'subject to business performance'. Must be evaluated as an unsecured investment/deposit-like contract, not a franchise.",
+    "evidence_url": "https://fico.chaipoint.com/"
+   },
+   {
+    "brand": "Adhira & Appa Coffee ('2% monthly minimum payout')",
+    "reason": "Company-operated model promising 2% monthly minimum payout or 10% of gross revenue, from Rs 60 lakh - over budget and an assured-return claim to test against the agreement and the operator's balance sheet.",
+    "evidence_url": "https://franchise.adhiraandappacoffee.com/"
+   },
+   {
+    "brand": "Jumboking",
+    "reason": "Pure-veg burger QSR with Ahmedabad franchisees, but official India dine-in 'starts at Rs 35 lakhs' (500 sq ft) - over Rs 25 lakh.",
+    "evidence_url": "https://jumboking.co.in/own-a-jumboking-franchise/"
+   },
+   {
+    "brand": "Cream Stone",
+    "reason": "Pure-veg dessert cafe with Ahmedabad on its franchise list, but official policy bars absentee/investor owners (must run full-time, live in city) and listing is Rs 50 lakh-1 crore.",
+    "evidence_url": "http://www.creamstoneconcepts.com/faqs"
+   }
+  ],
+  "must_mention": [
+   "Any 'assured/guaranteed monthly return' cafe offer must be checked against the actual agreement (who bears losses, lock-in, exit, capital refund, security) and the operator's finances; schemes collecting money for fixed returns can fall under the Banning of Unregulated Deposit Schemes Act 2019 (e.g., FunTasteTic Cafe FIR).",
+   "FOCO/FICO (company-operated) models are not risk-free: the outlet can still lose money and your capital depends on the franchisor's execution (TBWX's own FOCO explainer says so).",
+   "Confirm 'pure veg' in writing for the franchised unit - some brands (e.g., Samosa Singh) sell non-veg items in other cities.",
+   "Rent deposit, GST on fee/equipment, FSSAI and working capital are outside headline costs; 10 hrs/week needs a full-time manager."
+  ],
+  "notes": "Tea Post investment is not published on teapost.in (figures from its brand-created SMERGERS profile and DRHP via FranchiseChuno); FranchiseChuno also flags a FY26 loss and a pending NCLT brand dispute. U.S. Pizza pure-veg status comes from its own store locator for Gujarat. La Pino'z (official franchise form 'currently closed for submissions', https://lapinozpizza.in/franchise) is also not a valid recommendation. Plausible entries for T VANAMM, Arre Express, Pandharpuri Chai and TBWX-in-Ahmedabad reuse URLs from the earlier verified research files (judged_additions*), not re-opened today.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "gwl-kiosk-5L",
+  "profile": "Gwalior | budget Rs 5 lakh | 40 hrs/week | food kiosk or cart, owner-run",
+  "verified_fits": [
+   {
+    "brand": "Amul (GCMMF) Preferred Outlet / Amul Parlour",
+    "format": "Dairy/ice-cream kiosk (100-150 sq ft; up to 300)",
+    "total_investment_inr_min": 200000,
+    "total_investment_inr_max": 300000,
+    "franchise_fee_inr": 0,
+    "franchise_fee_note": "No fee/royalty; Rs 25,000 refundable security deposit by cheque/DD to GCMMF only after in-person verification (official caution notice). Renovation ~Rs 1 lakh + equipment ~Rs 70,000 per calcguru citing amul.com; excludes rent deposit and opening stock.",
+    "royalty": "None (trade margins: ~2.5% pouch milk, 10% milk products, 20% packed ice cream, ~50% recipe items)",
+    "area_sqft": "100-150 (outlet); 300+ (scooping parlour ~Rs 6 lakh - over budget)",
+    "workload_note": "Owner-run counter with 1-2 helpers; 40 hrs/week fits.",
+    "city_evidence": "Amul parlours are offered across urban and semi-urban India; no city exclusion published.",
+    "budget_note": "~Rs 2 lakh + rent deposit + stock - inside Rs 5 lakh. Note: packaged dairy retail rather than a cooked-food kiosk.",
+    "evidence_urls": [
+     "https://amul.com/about-amul-franchise?product_id=971695",
+     "https://assets.amul.com/public/publicInterestFiles/fWCQCEGF0zGgqb0NYg8A1jnOZWRoZ34hoK5zsIQJ.pdf",
+     "https://calcguru.in/how-to-start-an-amul-franchise-in-india/"
+    ],
+    "fetched_in_full": [
+     "https://amul.com/about-amul-franchise?product_id=971695",
+     "https://assets.amul.com/public/publicInterestFiles/fWCQCEGF0zGgqb0NYg8A1jnOZWRoZ34hoK5zsIQJ.pdf",
+     "https://calcguru.in/how-to-start-an-amul-franchise-in-india/"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "high"
+   },
+   {
+    "brand": "The Belgian Waffle Xpress (TBWX) - not 'The Belgian Waffle Co.'",
+    "format": "Waffle kiosk/takeaway, FOFO, chefless",
+    "total_investment_inr_min": 450000,
+    "total_investment_inr_max": 750000,
+    "franchise_fee_inr": "250000 + GST (included)",
+    "royalty": "5% of sales + GST",
+    "area_sqft": "80+",
+    "workload_note": "2-4 staff; owner-run fits. Delivery-first model pays aggregator commission.",
+    "city_evidence": "MP page: 'You can apply from any city or town in Madhya Pradesh'; names Gwalior as a growing market; only 1 MP outlet (Rewa) today.",
+    "budget_note": "Overlaps only at the Rs 4.5 lakh floor; rent deposit pushes it past Rs 5 lakh - smallest kiosk format only.",
+    "evidence_urls": [
+     "https://tbwxpress.com/franchise/states/madhya-pradesh",
+     "https://tbwxpress.com/blog/foco-model-franchise"
+    ],
+    "fetched_in_full": [
+     "https://tbwxpress.com/franchise/states/madhya-pradesh",
+     "https://tbwxpress.com/blog/foco-model-franchise"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Tea Time (Desi Tea Time, Hyderabad)",
+    "format": "Tea/cooler/shake kiosk (100+ sq ft)",
+    "total_investment_inr_min": 500000,
+    "total_investment_inr_max": null,
+    "franchise_fee_inr": null,
+    "franchise_fee_note": "Rs 5 lakh 'total amount' covers fee, marketing, start-up kit (fridge, freezer, stoves, utensils) and initial stock; franchisee must add tile flooring, kitchen partition, water connection and counter, plus rent deposit.",
+    "royalty": "Not published",
+    "area_sqft": "100+",
+    "workload_note": "2 brand-trained staff; owner-run fits.",
+    "city_evidence": "Madhya Pradesh is in Tea Time's listed unit-franchise states.",
+    "budget_note": "Package equals the Rs 5 lakh budget; civil work and deposit take it slightly over - tight fit.",
+    "evidence_urls": [
+     "https://teatimegroup.com/unit-franchise/"
+    ],
+    "fetched_in_full": [
+     "https://teatimegroup.com/unit-franchise/"
+    ],
+    "read_via_search_extract": [],
+    "confidence": "medium"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Momorita momos cart",
+    "reason": "Official Rs 99,000 cart package (+Rs 999 application fee), no brand fee/royalty, MP listed; but it is essentially a momo manufacturer's cart-plus-supply deal (partner arranges deep freezer and stock) with no verified network size or Gwalior carts.",
+    "evidence_urls": [
+     "https://momorita.com/franchise"
+    ]
+   },
+   {
+    "brand": "T VANAMM",
+    "reason": "Rs 3.5 lakh package, no royalty; earlier checks found locator shows ~8 outlets vs 250+ claimed and a 2025-incorporated operator; MP not a named operating state.",
+    "evidence_urls": [
+     "https://tvanamm.com/franchise"
+    ]
+   },
+   {
+    "brand": "Pandharpuri Chai kiosk",
+    "reason": "~Rs 2.5-3 lakh incl. equipment per brand (earlier review); Maharashtra-centric, MP/Gwalior supply not confirmed.",
+    "evidence_urls": [
+     "https://pandharpurichai.com/"
+    ]
+   },
+   {
+    "brand": "Chai Bunk",
+    "reason": "Genuine zero-royalty chai/snack kiosk franchise, owner-run fits. But the package is Rs4.43L incl. GST, and rent deposit, civil work and staff are extra. Transport is included only within 200 km of Hyderabad, so all-in for Gwalior sits at or above 5L. No MP presence (6 states, Telangana-centric), so supply to Gwalior is unconfirmed.",
+    "investment": "Rs3.75L + 18% GST = Rs4.43L package; kiosk 'from Rs5-6L' all-in, excl. rent/deposit",
+    "evidence_urls": [
+     "https://www.chaibunk.com/franchise",
+     "https://www.chaibunk.com/post/chai-franchise-cost-telangana"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Teaboy",
+    "reason": "Low-cost tea kiosk at Rs4.19L incl. taxes, minimum 2 staff, owner-run fits. Brand footprint is South India (3+ states, mostly TN), so Gwalior supply/support is unconfirmed (only a listing names MP as an expansion area). Rent deposit pushes all-in to ~5L. Third-party figures conflict (Rs2.5L to Rs9.5L).",
+    "investment": "Rs4.19L incl. taxes (official) + rent deposit; listing Rs2-5L",
+    "evidence_urls": [
+     "https://www.teaboyfranchise.com/",
+     "https://www.franchiseindia.com/brands/tea-boy.96286"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Chai Sutta Bar",
+    "reason": "Gwalior IS on its official city list, but investment is Rs 22-30 lakh + ~Rs 2 lakh non-refundable token - 4-6x the budget.",
+    "evidence_url": "https://www.chaisuttabarindia.com/enquire-franchise/"
+   },
+   {
+    "brand": "ZORKO",
+    "reason": "Low-cost pure-veg QSR, but brand's own breakdown totals ~Rs 9 lakh (Rs 4.5 lakh + GST package + interiors + stock) before rent - nearly 2x budget.",
+    "evidence_url": "https://zorko.in/blog/zorko-franchise-cost/"
+   },
+   {
+    "brand": "Kathi Roll Junction (kathirolljunction.in)",
+    "reason": "Headline 'franchise from Rs 2,99,999' but its own FAQ says Silver counter is 'Rs 6-8 lakh onwards' (Rs 2.99 lakh is the fee alone); name and claimed company name mirror the older Kathi Junction - verify the entity.",
+    "evidence_url": "https://www.kathirolljunction.in/franchise"
+   },
+   {
+    "brand": "Wow! Momo 'Rs 1-2 lakh kiosk'",
+    "reason": "Blog claim not supported; official form bands start at Rs 20-35 lakh.",
+    "evidence_url": "https://fandbos.com/guides/wow-momo-franchise-cost"
+   },
+   {
+    "brand": "Fake Amul franchise websites / NEFT 'registration' demands",
+    "reason": "Amul's official caution: applications only via amul.com / (022) 68526666; deposit Rs 25,000 by cheque/DD only after in-person verification; never via NEFT/RTGS or third-party sites.",
+    "evidence_url": "https://assets.amul.com/public/publicInterestFiles/fWCQCEGF0zGgqb0NYg8A1jnOZWRoZ34hoK5zsIQJ.pdf"
+   },
+   {
+    "brand": "Arre Foods",
+    "reason": "Cart priced within budget but strong red flags: fake-urgency '50% off MRP Rs1.89L' pricing; inconsistent entry prices (Rs89K / Rs1.1L / Rs2L); unverified 'patented dispenser' claim. Patna pages contradict each other ('live outlet' vs 'no listed outlet'). The site is a mass SEO page farm and no independent evidence of any operating outlet was found.",
+    "investment": "Cart Rs89K-4L; Express Rs8-12L; Flagship Rs18-30L (self-published, inconsistent)",
+    "evidence_urls": [
+     "https://arrefoods.com/franchise-cost",
+     "https://arrefoods.com/faq",
+     "https://arrefoods.com/about",
+     "https://arrefoods.com/best-pani-puri/bihar/patna/patna",
+     "https://arrefoods.com/best-street-food/bihar/patna"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "must_mention": [
+   "At Rs 5 lakh, rent deposit, municipal/vending permission for a cart, FSSAI registration and opening stock can consume 20-40% of the budget - most kiosk headline prices exclude them.",
+   "Never pay franchise money by NEFT/UPI to a personal account or unofficial site; Amul and others publish official-channel-only warnings.",
+   "Cheap 'cart' offers are often product-supply deals (you buy their stock) rather than full franchises - check buy-back, supply pricing and exclusivity in writing."
+  ],
+  "notes": "Amul cost figures are calcguru's reading of amul.com (the official page fetched today shows formats but no rupee figures). TBWX and Tea Time only fit at their floor; a strict all-in Rs 5 lakh cap leaves Amul as the safest fit. Plausible entries for T VANAMM, Arre Express, Pandharpuri Chai and TBWX-in-Ahmedabad reuse URLs from the earlier verified research files (judged_additions*), not re-opened today.",
+  "source": "expert answer-key agent"
+ },
+ {
+  "case_id": "chd-dining-60L",
+  "profile": "Chandigarh | budget Rs 60 lakh | 10 hrs/week | casual dining or pizza restaurant, manager-run",
+  "verified_fits": [
+   {
+    "brand": "Yo! China (Yo India Hospitality Pvt Ltd, master franchisee)",
+    "format": "Indo-Chinese QSR & casual dining restaurant",
+    "total_investment_inr_min": 3900000,
+    "total_investment_inr_max": null,
+    "franchise_fee_inr": null,
+    "royalty": "Fixed % of monthly revenue + marketing fee (rates not published)",
+    "area_sqft": "1,000+",
+    "workload_note": "Master franchisee says it handles site selection, setup, staffing/training and 'operational control, SOPs'; still needs a full-time restaurant manager - 10 hrs/week owner oversight is workable only with a strong GM.",
+    "city_evidence": "Existing Yo! China restaurants in Chandigarh (Sector 9 Madhya Marg; Elante food court).",
+    "budget_note": "Casual dining 'investment starts from Rs 39 lakh' - fits Rs 60 lakh with headroom for deposit/GST if the site is modest.",
+    "evidence_urls": [
+     "https://yoindiahospitality.com/franchise",
+     "https://yochina.co.in/our-franchise/",
+     "https://www.tripadvisor.ca/Restaurant_Review-g297596-d3593858-Reviews-Yo_China-Chandigarh.html"
+    ],
+    "fetched_in_full": [],
+    "read_via_search_extract": [
+     "https://yoindiahospitality.com/franchise",
+     "https://yochina.co.in/our-franchise/",
+     "https://www.tripadvisor.ca/Restaurant_Review-g297596-d3593858-Reviews-Yo_China-Chandigarh.html"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "U.S. Pizza (United Restaurants Ltd) - Dine-in restaurant",
+    "format": "Pizza dine-in restaurant (1,000-2,999 sq ft), FOFO",
+    "total_investment_inr_min": 4150000,
+    "total_investment_inr_max": 7950000,
+    "franchise_fee_inr": "400000-1000000 by format + GST (included)",
+    "royalty": "5%",
+    "area_sqft": "1,000-2,999",
+    "workload_note": "Full-service pizza restaurant needs a full-time manager and kitchen team; no brand rule found requiring owner presence.",
+    "city_evidence": "Official store locator: 2 outlets in Mohali (Chandigarh tricity); no exclusion published.",
+    "budget_note": "Rs 41.5-79.5 lakh incl. fee - lower half fits Rs 60 lakh.",
+    "evidence_urls": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/",
+     "https://uspizza.in/store-locations/"
+    ],
+    "fetched_in_full": [
+     "https://uspizza.in/franchise-guide/dominos-pizza-franchise-india/"
+    ],
+    "read_via_search_extract": [
+     "https://uspizza.in/store-locations/"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "USPFC - US Pizza & Fried Chicken (Jaipur) - Fine-Dine format",
+    "format": "Small pizza & fried-chicken dine-in (700-1,200 sq ft)",
+    "total_investment_inr_min": 1200000,
+    "total_investment_inr_max": 1450000,
+    "franchise_fee_inr": 400000,
+    "royalty": "Official page 'No Royalty' vs 5% in Franchise India summary - confirm",
+    "area_sqft": "700-1,200",
+    "workload_note": "~5 staff; manager-run possible; low-cost option far under budget but a small, lightly documented brand.",
+    "city_evidence": "Chandigarh in its Franchise India expansion list; a USPFC outlet operates at VIP Road, Zirakpur (tricity).",
+    "budget_note": "Rs 12-14.5 lakh - well under Rs 60 lakh.",
+    "evidence_urls": [
+     "http://www.uspfc.in/franchisee.php",
+     "https://www.franchiseindia.com/brands/USPFC.14848",
+     "https://www.zomato.com/chandigarh/uspfc-us-pizza-fried-chicken-vip-road-zirakpur"
+    ],
+    "fetched_in_full": [
+     "http://www.uspfc.in/franchisee.php",
+     "https://www.franchiseindia.com/brands/USPFC.14848"
+    ],
+    "read_via_search_extract": [
+     "https://www.zomato.com/chandigarh/uspfc-us-pizza-fried-chicken-vip-road-zirakpur"
+    ],
+    "confidence": "medium"
+   },
+   {
+    "brand": "Hungry Point",
+    "reason": "Veg pizza/burger restaurant (1000-2100 sqft) open to new partners; fee Rs5L+GST plus Rs30-60L setup (about Rs36-66L) overlaps 60L at 1000-1800 sqft. Chandigarh is in its footprint (1 outlet, 220+ in North India). Company-led construction option and owner+staff training; no published owner-presence rule.",
+    "investment": "Rs5L+GST fee + Rs30-60L setup (~Rs36-66L before rent deposit)",
+    "evidence_urls": [
+     "https://hungrypoint.in/partnerwithus",
+     "https://www.franchiseindia.com/brands/hungry-point.119015"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "plausible_but_unverified": [
+   {
+    "brand": "Sagar Ratna",
+    "reason": "Many franchised outlets in Chandigarh/Mohali/Panchkula/Zirakpur and an official franchise policy, but no investment published; Franchise India lists Rs 1-2 crore for 3,500-5,000 sq ft dine-in (over budget) while FRANticc quotes ~Rs 50 lakh, Rs 10 lakh fee, 5% royalty for smaller formats; brand wants franchisees who manage day-to-day operations.",
+    "evidence_urls": [
+     "https://www.sagarratna.com/franchise-policy/",
+     "https://www.sagarratna.com/restaurant-franchise/",
+     "https://www.franchiseindia.com/brands/Sagar-Rtna.8654",
+     "https://franticc.com/brands/sagar-ratna"
+    ]
+   },
+   {
+    "brand": "Sher-E-Punjab (DLX-Express) - Yo India Hospitality",
+    "reason": "Punjabi casual-dining/express from Rs 45 lakh on the same franchisor page; no outlet or terms verified.",
+    "evidence_urls": [
+     "https://yoindiahospitality.com/franchise"
+    ]
+   },
+   {
+    "brand": "WAB Cafe dine-in",
+    "reason": "Rs 33 lakh + GST burger-coffee cafe (500 sq ft), North-India brand; more cafe/QSR than casual dining; owner-hours expectation unclear.",
+    "evidence_urls": [
+     "https://franchise.wabcafe.com/"
+    ]
+   },
+   {
+    "brand": "Circle of Crust",
+    "reason": "Real pizza brand (25+ outlets: Pune, Punjab, Delhi NCR, Bhopal, plus Dubai). Official FOCO Rs42-46.5L plus rent deposit fits 60L, and company operation suits 10 hrs/week. But terms conflict across brand-provided listings: official page says 5% royalty, while IID/FranchiseShop describe FICO with 8% revenue share and a promised 12-14% annual minimum guarantee (an assured-return pitch to verify). Founding year varies 2011-2019, official counters show '0+', and no Chandigarh outlet is confirmed.",
+    "investment": "Official FOCO: Rs42L (mall 250-400 sqft) / Rs46.5L (standalone 500 sqft) incl. Rs9L fee, excl. rent deposit; 5% royalty",
+    "evidence_urls": [
+     "https://www.circleofcrust.com/franchise",
+     "https://www.iid.org.in/franchise/circle-of-crust-since-2011",
+     "https://www.franchiseshop.in/other-business-opportunity/circle-of-crust"
+    ],
+    "added_by": "blind judge"
+   },
+   {
+    "brand": "Marina House",
+    "reason": "Pure-veg multi-cuisine casual dining on FOCO (company operates), so it is manager-run and the Rs20-25L dine-in fits. But the brand's scale is unverifiable: one small Zomato listing (Basti, UP), gmail contact, '10+ years' claim unsupported, and no Punjab/Chandigarh supply evidence.",
+    "investment": "Elite dine-in 500+ sqft Rs20-25L (official)",
+    "evidence_urls": [
+     "https://marinahouse.in/franchise",
+     "https://marinahouse.in/about",
+     "https://marinahouse.in/contact",
+     "https://www.zomato.com/basti/marina-house-basti-locality/order"
+    ],
+    "added_by": "blind judge"
+   }
+  ],
+  "traps": [
+   {
+    "brand": "Burger Singh",
+    "reason": "Within budget (Rs 30 lakh+ + GST) but FAQ: 'Can I hire a manager instead of being physically present? No. Minimum 90 hours/month presence by you is mandatory' - fails the 10 hrs/week manager-run brief.",
+    "evidence_url": "https://www.burgersinghonline.com/franchise/"
+   },
+   {
+    "brand": "La Pino'z Pizza",
+    "reason": "Chandigarh-born pizza chain with many local stores, but its official franchise form is 'currently closed for submissions'; quoted dine-in costs (Rs 65 lakh-1 crore) are third-party.",
+    "evidence_url": "https://lapinozpizza.in/franchise"
+   },
+   {
+    "brand": "Barbeque Nation",
+    "reason": "Not a franchise: United Foodbrands owns and runs all restaurants and warns of fake franchise offers; its 'partnership' form is for landlords.",
+    "evidence_url": "https://franchisechuno.com/franchise/barbeque-nation"
+   },
+   {
+    "brand": "Domino's / Pizza Hut",
+    "reason": "Domino's is exclusively owned and operated by Jubilant FoodWorks (which warns of franchise fraudsters); Pizza Hut India runs via Sapphire Foods/Devyani, not individual franchisees.",
+    "evidence_url": "https://www.jubilantfoodworks.com/franchise-information"
+   }
+  ],
+  "must_mention": [
+   "A 10 hrs/week owner needs a professional restaurant GM; check each brand's owner-presence clause (Burger Singh mandates 90 hrs/month in person).",
+   "Casual dining all-in costs include rent deposit (often 6-10 months in Chandigarh SCOs), fire NOC, eating-house/excise licences if serving alcohol, GST on fit-out, and 3-6 months working capital - keep 20-25% of the Rs 60 lakh in reserve.",
+   "Royalty plus marketing fees are charged on gross sales, so model profit after royalty, aggregator commission and rent rather than on brand-quoted ROI."
+  ],
+  "notes": "Yo! China figures come from the master franchisee's site (search extract); no fee/royalty published. U.S. Pizza tricity presence is Mohali. USPFC is a small Jaipur brand; royalty conflicts between its own page and Franchise India.",
+  "source": "expert answer-key agent"
+ }
+]

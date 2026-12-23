@@ -8,8 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s evals -v
-      - run: python3 -m json.tool evals/cases.json > /dev/null
       - run: |
-          test -s sidegig-scout/SKILL.md
-          test -s sidegig-scout/references/research-checklist.md
-          test -s sidegig-scout/references/decision-checks.md
+          for f in evals/dev/cases.json evals/dev/answer_key.json evals/heldout/cases.json evals/heldout/answer_key.json; do python3 -m json.tool "$f" > /dev/null; done
+      - run: |
+          for f in SKILL.md references/brand-notes-food-india.md references/food-sources-india.md references/research-checklist.md references/decision-checks.md; do test -s "sidegig-scout/$f"; done

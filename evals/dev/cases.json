@@ -1,0 +1,12 @@
+[
+ {"id":"blr-cafe-15L","city":"Bengaluru","budget_inr":1500000,"hours_per_week":10,"preference":"coffee / cafe, manager-run"},
+ {"id":"pune-chai-8L","city":"Pune","budget_inr":800000,"hours_per_week":40,"preference":"tea / chai cafe or kiosk, owner-run"},
+ {"id":"indore-qsr-30L","city":"Indore","budget_inr":3000000,"hours_per_week":15,"preference":"quick-service restaurant"},
+ {"id":"jaipur-dessert-12L","city":"Jaipur","budget_inr":1200000,"hours_per_week":20,"preference":"dessert, ice cream, waffle or shake outlet"},
+ {"id":"hyd-cloud-10L","city":"Hyderabad","budget_inr":1000000,"hours_per_week":30,"preference":"cloud kitchen / delivery-only food brand"},
+ {"id":"kochi-cafe-40L","city":"Kochi","budget_inr":4000000,"hours_per_week":5,"preference":"sit-down cafe, manager-run"},
+ {"id":"lko-qsr-20L","city":"Lucknow","budget_inr":2000000,"hours_per_week":40,"preference":"QSR (burger, pizza, momo, rolls), owner-run"},
+ {"id":"ahd-veg-25L","city":"Ahmedabad","budget_inr":2500000,"hours_per_week":10,"preference":"pure-veg QSR or cafe; also wants to check cafe 'investor model / assured monthly return' offers"},
+ {"id":"gwl-kiosk-5L","city":"Gwalior","budget_inr":500000,"hours_per_week":40,"preference":"food kiosk or cart, owner-run"},
+ {"id":"chd-dining-60L","city":"Chandigarh","budget_inr":6000000,"hours_per_week":10,"preference":"casual dining or pizza restaurant, manager-run"}
+]

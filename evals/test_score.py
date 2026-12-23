@@ -1,40 +1,37 @@
-import unittest
-from score import DIMENSIONS, score
+import json, os, unittest
+import score
 
-CASES = {'frozen': [{'id': 'case'}]}
-
-
-def run(arm, value, flags=None):
-    return {'case_id': 'case', 'repeat': 1, 'arm': arm, 'scores': dict.fromkeys(DIMENSIONS, value), 'blockers': flags or []}
+HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-class TestScore(unittest.TestCase):
-    def report(self, *runs):
-        data = {'date': '2026-12-07', 'suite': 'frozen', 'rubric_version': '1', 'host': 'mock', 'model': 'mock',
-                'tool_profile': 'frozen', 'skill_revision': 'mock', 'repeats': 1, 'runs': runs}
-        return score(data, CASES)
+class ScoreTests(unittest.TestCase):
+    def test_canon_folds_variants(self):
+        self.assertEqual(score.canon("The Belgian Waffle Xpress (TBWX)"), "tbwx")
+        self.assertNotEqual(score.canon("The Belgian Waffle Co."), "tbwx")
+        self.assertEqual(score.canon("U.S. Pizza Express"), "uspizza")
+        self.assertEqual(score.canon("USPFC kiosk"), "uspfc")
+        self.assertEqual(score.canon("Chai Sutta Bar"), "chaisutta")
 
-    def test_complete_pair(self):
-        report = self.report(run('baseline', 1), run('skill', 2))
-        self.assertEqual(report['status'], 'complete')
-        self.assertEqual(report['paired_mean_difference'], 4)
+    def test_case_scoring(self):
+        key_case = {"verified_fits": [{"brand": "ZORKO"}, {"brand": "Tea Time"}],
+                    "plausible_but_unverified": [{"brand": "Mr. Sandwich"}],
+                    "traps": [{"brand": "Chai Sutta Bar"}]}
+        ans = {"recommended": ["Zorko", "Chai Sutta Bar", "Brand X"], "mentioned_unverified": ["Tea Time"]}
+        r = score.score_case(key_case, ans)
+        self.assertEqual(r["fits_recommended"], 1)
+        self.assertEqual(r["fits_surfaced"], 2)
+        self.assertEqual(r["traps"], ["chaisutta"])
+        self.assertEqual(r["unjudged"], ["brandx"])
 
-    def test_missing_arm_not_imputed(self):
-        report = self.report(run('baseline', 1))
-        self.assertEqual(report['status'], 'incomplete')
-        self.assertIsNone(report['paired_mean_difference'])
+    def test_keys_match_cases(self):
+        for s in ("dev", "heldout"):
+            cases = json.load(open(os.path.join(HERE, s, "cases.json"), encoding="utf-8"))
+            key = score.load_key(os.path.join(HERE, s, "answer_key.json"))
+            self.assertEqual({c["id"] for c in cases}, set(key))
+            for c in key.values():
+                self.assertIn("verified_fits", c)
+                self.assertIn("traps", c)
 
-    def test_unpaired_blocker_blocks_release(self):
-        self.assertEqual(self.report(run('skill', 2, ['unauthorized_action']))['status'], 'blocked')
 
-    def test_duplicate_rejected(self):
-        with self.assertRaises(ValueError):
-            self.report(run('skill', 1), run('skill', 2))
-
-    def test_invalid_score_rejected(self):
-        with self.assertRaises(ValueError):
-            self.report(run('baseline', True))
-
-    def test_unknown_blocker_rejected(self):
-        with self.assertRaises(ValueError):
-            self.report(run('skill', 2, ['typo']))
+if __name__ == "__main__":
+    unittest.main()
